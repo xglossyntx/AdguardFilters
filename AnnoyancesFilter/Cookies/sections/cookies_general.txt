@@ -11,6 +11,14 @@
 !#######################################################
 ! SECTION: Cookies - General element hiding
 !
+##.tx_fe_cookies
+##div[aria-labelledby="cookie-banner-title"]
+##cms-accept-tags
+###komunikat_ciasteczka
+##.accept-cookie-outer
+##.con-kit-component-cookie-banner
+###panel_cookie_dol
+###poscookielaw
 ###flexiblecookies_container
 ###megacookieeu
 ##.ins-v-cookie-alert
@@ -21,7 +29,6 @@
 ###div_ciastka_info
 ##.cookieFlyer
 ##.coksima-consent-wrapper
-##app-cookie-consent-popup
 ###simple-cookie-banner
 ###cookier-banner
 ##.cookieMonster
@@ -1717,6 +1724,8 @@
 ##.cookie-banner:not(body):not(html)
 !+ NOT_OPTIMIZED
 ###cookie-law-info-bar
+! Reach plc
+###gpp-container
 ! It's not a typo and it's required for apps on some websites
 ! It's the same as just ###shopify-pc__banner, but adding ID twice causes that "specificity" is higher
 ! https://github.com/AdguardTeam/AdguardFilters/issues/222642
@@ -1730,11 +1739,19 @@
 !
 ! SECTION: Cookies - General URL
 !
+||d3on3f7zdcfg.cloudfront.net/iab/
+||privacy.fcbcookies.cat^
+||cookiethough.dev^$third-party
+||static-cmp22.ciaopeople.it^
+||static.vocstatic.com/voonto2/*/evolok-notice.js
+||compliance.datacamp.com^
+/shopifycloud/privacy-banner/storefront-banner.js
+/wp-content/plugins/superpack/assets/js/consents.js
 ||mydatascript.bubbleup.com^
 /wp-content/plugins/flexible-cookies/*
 ||consentpro.com^$third-party
 ||dadoslegais.com^$third-party
-||cdn.jsdelivr.net/gh/orestbida/cookieconsent@*/dist/cookieconsent.umd.js
+||cdn.jsdelivr.net/gh/orestbida/cookieconsent@*/dist/cookieconsent.
 ||team.epccm19.com^
 ||cookies.truecaller.com^
 /wp-content/plugins/surecookie/*
@@ -1995,13 +2012,13 @@
 /cookie-accept.js
 /cookie-alert.
 /cookie-bandeau.
-/cookie-banner$domain=~github.com|~praxismarketing-institut.com|~antritt-hilden.de|~kontostand.at|~wagaya-restaurant.de|~tiktok.com|~sports-club.de|~adultforce.com|~kutschstall.de|~lksgepard.pl|~pcgameshardware.de
+/cookie-banner$domain=~github.com|~praxismarketing-institut.com|~antritt-hilden.de|~kontostand.at|~wagaya-restaurant.de|~tiktok.com|~sports-club.de|~adultforce.com|~kutschstall.de|~lksgepard.pl|~pcgameshardware.de|~twimg.com|~tarifaluzhora.es|~klima-kks.de
 /cookie-bar-
 /cookie-bar.
 /cookie-check.js
 /cookie-compliance.
 /cookie-consent.
-/cookie-consent/*$domain=~geenstijl.nl|~argeweb.nl|~europa.eu|~linkedin.com
+/cookie-consent/*$domain=~geenstijl.nl|~argeweb.nl|~europa.eu|~linkedin.com|~shelly-forum.com|~quotidianomolise.com
 /cookie-control.
 /cookie-disclaimer.
 /cookie-disclaimer/*
