@@ -4844,7 +4844,7 @@ macboxtv29.xyz###gif-banner
 ! Source: sampiyontv2.xyz; sampiyon.tv
 [$domain=/sampiyon(tv)?\d*\.(xyz\|tv)$/]##a[rel="nofollow sponsored noopener"]
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-sampiyontv2.xyz,sampiyontv3.xyz,sampiyon.tv##a[rel="nofollow sponsored noopener"]
+sampiyontv2.xyz,sampiyontv3.xyz,tr.sampiyon.tv##a[rel="nofollow sponsored noopener"]
 !#endif
 !
 ! Frequently changed domains: betanotv*.site
@@ -4898,12 +4898,12 @@ restizle858.com##.banner-container
 [$domain=/harbitv\d+\.live$/]##.odds-container
 [$domain=/harbitv\d+\.live$/]##.header-top > div.header-text
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-harbitv9.live##div[class^="reklam-"]
-harbitv9.live##body > header
-harbitv9.live##.footer-links
-harbitv9.live###big-wins-ticker
-harbitv9.live##.odds-container
-harbitv9.live##.header-top > div.header-text
+harbitv10.live##div[class^="reklam-"]
+harbitv10.live##body > header
+harbitv10.live##.footer-links
+harbitv10.live###big-wins-ticker
+harbitv10.live##.odds-container
+harbitv10.live##.header-top > div.header-text
 !#endif
 !
 ! Frequently changed domains: kodamantv*.com
