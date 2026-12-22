@@ -8,6 +8,13 @@
 ! Bad: ||ad.doubleclick.net^ (should be in adservers.txt)
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/247356
+usca.my903.com#%#//scriptlet('prevent-constructor', 'Promise', '/ats.js')
+!#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb)
+@@||anymind360.com/js/*/ats.js$domain=usca.my903.com
+!#endif
+! https://github.com/AdguardTeam/AdguardFilters/issues/245318
+xchina.co##div[data-block-overlay]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234769
 soft8ware.com#%#//scriptlet('prevent-setTimeout', 'triggerAdBlockModal')
 !#if (adguard_app_ios || adguard_ext_android_cb)
@@ -23,6 +30,8 @@ laosu.tech#@#.ad-block
 freedidi.com#%#//scriptlet('abort-on-property-read', 'SPM_CONFIG.adblockOnly')
 ||freedidi.com/wp-content/plugins/abn-wall/assets/abn-wall.
 ! https://github.com/AdguardTeam/AdguardFilters/issues/230535
+wxredian.com#$#.adblock-warning { display: none !important; }
+wxredian.com#$#body { overflow: auto !important; }
 wxredian.com#%#//scriptlet('set-constant', 'checkAdScript', 'noopFunc')
 !+ PLATFORM(ios, ext_android_cb, ext_safari)
 @@||quge5.com/88/tag.min.js$domain=wxredian.com
@@ -31,6 +40,10 @@ jav224.shop,ttp229.shop,clp126.shop,hsq233.shop#@#.ad-unit:not(.textads)
 jav224.shop,ttp229.shop,clp126.shop,hsq233.shop#%#//scriptlet('prevent-setTimeout', '](getComputedStyle,')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/228610
 ! https://github.com/AdguardTeam/AdguardFilters/issues/228606
+||huavod.net/static/js/ntc.js
+||huavod.com/static/js/ntc.js
+huavod.net,huavod.com#$#.ec-ad { position: fixed !important; left: -99999px !important; top: -99999px !important; width: 1px !important; height: 1px !important; opacity: 0.01 !important; visibility: visible !important; }
+huavod.net,huavod.com#$#.hr-banner-stack {position: fixed !important; left: -99999px !important; top: -99999px !important; width: 1px !important; height: 1px !important; opacity: 0.01 !important; visibility: visible !important; }
 huavod.cc,huavod.top,huavod.net,huavod.com,huaren.live###hr-notice-box
 huavod.cc,huavod.top,huavod.net,huavod.com,huaren.live##body > div[class^="hr-t-"]
 huavod.cc,huavod.top,huavod.net,huavod.com,huaren.live#%#//scriptlet('trusted-replace-argument', 'Document.prototype.querySelectorAll', '0', 'no_ads', 'a.item[title="体育"]')
@@ -110,7 +123,6 @@ mcappx.com#%#//scriptlet('prevent-element-src-loading', 'script', '/pagead2\.goo
 surirt.com#%#//scriptlet('set-constant', 'ad_id_for_555', '')
 surirt.com#%#//scriptlet('set-constant', 'all520dddaaa2022ccc', 'true')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/200617
-445nan.com#@#.ad-box:not(#ad-banner):not(:empty)
 445nan.com#%#//scriptlet('prevent-setTimeout', '.offsetHeight == 0')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/196174
 ||174.127.195.98/bbs/include/javascript/adblock.js
