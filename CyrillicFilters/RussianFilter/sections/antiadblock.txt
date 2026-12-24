@@ -10,6 +10,20 @@
 ! NOTE: UA rules copied to Ukrainian filter
 ! TODO: Remove not multi lang rules with .ua tld after splitting the filter (look at the end of file)
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249211
+kinonox.com#@#ins.adsbygoogle[data-ad-client]
+! https://github.com/AdguardTeam/AdguardFilters/issues/247121
+||kabanychrr4.com/site-support-guard.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/243621
+ani5.top,ani7.top,jut-su.online#%#//scriptlet('google-ima3')
+! https://github.com/AdguardTeam/AdguardFilters/issues/242938
+questtime.net#%#//scriptlet('abort-on-property-read', 'pageVars.itemAc')
+!#if (adguard_app_ios || adguard_ext_android_cb)
+questtime.net#@#.ad-unit:not(.textads)
+questtime.net#@#.ad-zone
+questtime.net#@#.ads-banner
+@@||yandex.ru/ads/system/context.js$domain=questtime.net
+!#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240854
 ritsatv.ru#%#//scriptlet('prevent-setTimeout', 'checkAds')
 !#if (adguard_app_ios || adguard_ext_android_cb)
@@ -36,6 +50,8 @@ rr4farmtrof.com#%#//scriptlet('prevent-navigation', '?ft_client_block=1')
 ||strm.yandex.ru/vh-canvas-converted/$domain=rr4farmtrof.com
 @@||yandex.ru/ads/system/context.js$domain=rr4farmtrof.com
 @@||yandex.ru/ads/system/ap-loader.js$domain=rr4farmtrof.com
+@@||yastatic.net/partner-code-bundles/*.js^$domain=rr4farmtrof.com
+@@||yandex.ru/ads/meta/*?target-ref=$domain=rr4farmtrof.com
 !#safari_cb_affinity(privacy)
 @@||mc.yandex.ru/metrika/tag.js$domain=rr4farmtrof.com
 @@||mc.yandex.com/watch/*?wmode=*&page-url=
@@ -154,9 +170,16 @@ positiverecords.ru#@#.ad-google
 ||tests24.su^$cookie=/^ai/
 ! pikabu.ru
 pikabu.ru#%#//scriptlet('abort-on-property-write', 'Ya')
-pikabu.ru$$script:contains(/\.getPropertyPriority.*=requestAnimationFrame/)
+!+ NOT_PLATFORM(ext_ff)
+pikabu.ru$$script:contains(/\.getPropertyPriority.*new BroadcastChannel/)
+!+ NOT_PLATFORM(ext_chromium_mv3, ext_ff, windows, mac, android, cli)
+pikabu.ru#%#(function(){if(window.__pkbDecoy)return;window.__pkbDecoy=1;var A='article.story';function k(a){try{if(a.dataset.authorId==='9'&&a.dataset.textLength==='2')return!0;if(a.querySelector('.story__placeholder,.ya-advert-2,[id^="adfox_"]'))return!0;if(a.querySelector(':scope > .story__main > header.story__content-wrapper'))return!0;if(!a.querySelector('a[href],img,video,iframe')&&!(a.innerText||'').trim())return!0}catch(e){}return!1}function h(){var a=[],b=[],i,j,r,s,c,l;for(i=0;i<document.styleSheets.length;i++){try{r=document.styleSheets[i].cssRules}catch(e){continue}if(!r)continue;for(j=0;j<r.length;j++){s=r[j];c=s.style;l=s.selectorText||'';if(!c||!/^\.[\w-]+$/.test(l))continue;l=l.slice(1);if(/min-height:\s*calc\(\d+px\)/.test(s.cssText))b.push(l);if(/all:\s*unset/.test(s.cssText)&&/display:\s*block/.test(s.cssText))a.push(l)}}return{a:a,b:b}}var C=null;function w(){var x=h();if(x.a.length||x.b.length)C=x;var o=C||x;o.b.forEach(function(n){document.querySelectorAll('.'+n).forEach(function(e){e.classList.remove(n)})});o.a.forEach(function(n){document.querySelectorAll('.'+n).forEach(function(e){var t=e.closest(A);if(t&&k(t))t.remove();else e.remove()})});document.querySelectorAll(A).forEach(function(e){if(k(e))e.remove()});document.querySelectorAll('header.story__header').forEach(function(e){if(!e.querySelector('a')){var t=e.closest(A);if(t&&k(t))t.remove();else e.remove()}});document.querySelectorAll('style').forEach(function(e){var t=e.textContent||'';if(/a-blink-light|grid-template-areas|min-height:\s*calc\(\d+px\)/.test(t))e.remove()});document.querySelectorAll('.sidebar__inner *').forEach(function(e){if(e.style&&e.style.gridArea)e.style.removeProperty('grid-area')})}var T;function q(){clearTimeout(T);T=setTimeout(w,50)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',q);new MutationObserver(q).observe(document.documentElement,{childList:!0,subtree:!0});q()})();
+!+ PLATFORM(ext_chromium_mv3, ext_ff)
+pikabu.ru#%#//scriptlet("trusted-create-element", "head", "script", "", "(function(){if(window.__pkbDecoy)return;window.__pkbDecoy=1;var A='article.story';function k(a){try{if(a.dataset.authorId==='9'&&a.dataset.textLength==='2')return!0;if(a.querySelector('.story__placeholder,.ya-advert-2,[id^=adfox]'))return!0;if(a.querySelector(':scope > .story__main > header.story__content-wrapper'))return!0;if(!a.querySelector('a[href],img,video,iframe')&&!(a.innerText||'').trim())return!0}catch(e){}return!1}function h(){var a=[],b=[],i,j,r,s,c,l;for(i=0;i<document.styleSheets.length;i++){try{r=document.styleSheets[i].cssRules}catch(e){continue}if(!r)continue;for(j=0;j<r.length;j++){s=r[j];c=s.style;l=s.selectorText||'';if(!c||l.charAt(0)!=='.'||l.length<2||/[^A-Za-z0-9_-]/.test(l.slice(1)))continue;l=l.slice(1);if(/min-height: *calc[(][0-9]+px[)]/.test(s.cssText))b.push(l);if(/all: *unset/.test(s.cssText)&&/display: *block/.test(s.cssText))a.push(l)}}return{a:a,b:b}}var C=null;function w(){var x=h();if(x.a.length||x.b.length)C=x;var o=C||x;o.b.forEach(function(n){document.querySelectorAll('.'+n).forEach(function(e){e.classList.remove(n)})});o.a.forEach(function(n){document.querySelectorAll('.'+n).forEach(function(e){var t=e.closest(A);if(t&&k(t))t.remove();else e.remove()})});document.querySelectorAll(A).forEach(function(e){if(k(e))e.remove()});document.querySelectorAll('header.story__header').forEach(function(e){if(!e.querySelector('a')){var t=e.closest(A);if(t&&k(t))t.remove();else e.remove()}});document.querySelectorAll('style').forEach(function(e){var t=e.textContent||'';if(/a-blink-light|grid-template-areas|min-height: *calc[(][0-9]+px[)]/.test(t))e.remove()});document.querySelectorAll('.sidebar__inner *').forEach(function(e){if(e.style&&e.style.gridArea)e.style.removeProperty('grid-area')})}var T;function q(){clearTimeout(T);T=setTimeout(w,50)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',q);new MutationObserver(q).observe(document.documentElement,{childList:!0,subtree:!0});q()})()")
 !#if (!adguard_app_windows && !adguard_app_mac && !adguard_app_android && !adguard_app_cli)
-pikabu.ru#%#//scriptlet('remove-node-text', 'script', '/xhr\[\'setRequestHeader\']|new window[\s\S]+ownerId/')
+pikabu.ru#%#//scriptlet('set-constant', 'Object.prototype.renderTo', 'undefined')
+pikabu.ru##.sidebar__inner > div.sidebar-block_half
+pikabu.ru##.b-page-story__bf-comments > div[class^="story"]
 !#endif
 ! sports.ru
 sports.ru#%#//scriptlet('json-prune', 'direct rtbAuctionInfo')
@@ -696,8 +719,6 @@ dni.ru$$script[tag-content="var sc = document.createElement"][max-length="400"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/12158
 @@||suj.li/assets/xnew/js/fuckadblock.js
 @@||suj.li^$generichide
-@@||mctqu.com/static/player.js$domain=suj.li
-@@||mctqu.com/*?p=$domain=suj.li
 ! Авторизация Wi-Fi в московском метро
 !+ PLATFORM(ios)
 @@||auth.wi-fi.ru^$document
@@ -827,8 +848,6 @@ hideip.me#$#img[src^="/src/img/rekl/"] { opacity: 0 !important; pointer-events: 
 hideip.me#$#img[src^="https://rsocks.net/resources/banners/"] { opacity: 0 !important; pointer-events: none !important; }
 hideip.me#$#img[src^="https://proxy6.net/static/img/b/"] { opacity: 0 !important; pointer-events: none !important; }
 hideip.me#$#a[href="/advertising"] { pointer-events: none!important; }
-@@||num-link.ru/banner/$script,domain=hideip.me
-@@||num-link.ru/link/list/*.js$domain=hideip.me
 @@||hideip.me/src/img/add_br
 @@||hideip.me/src/advert.js
 ! d-mod.ru
@@ -906,19 +925,31 @@ $script,xmlhttprequest,domain=dzen.ru|dzeninfra.ru,jsonprune=\$..[direct\, "rtbA
 dzen.ru#%#//scriptlet('remove-cookie', '/blcrm|bltsr|zmFQeXtI|JPIqApiY|computer/')
 !
 ! Dzen main page
-dzen.ru##div[data-testid="trends-entry-desktop"]
-dzen.ru##a[class*="flash-modal__marketing-"]
-dzen.ru###ya-dist-splashscreen
-dzen.ru###ya-dist-popup
-dzen.ru###ya-dist-teaser
-dzen.ru##div[class*="bannerMain"]
+dzen.ru##div[class^="news-"] > div[id*="_R-E-"]
+dzen.ru#%#//scriptlet('abort-on-property-read', 'yaads')
+dzen.ru##div[class^="dzen-desktop--desktop-skeleton__"]
+dzen.ru##div[class^="dzen-desktop--horizontal-article-skeleton__"]
+dzen.ru##div[class^="dzen-desktop--feed-one-column-right-skeleton__"]
+dzen.ru##div[class^="dzen-desktop--feed-one-column-right-skeleton__card-"]
+dzen.ru##div[class^="dzen-desktop--feed-one-column__skeletonAnchor-"]
 [$path=/^\/$|\/\?/]dzen.ru###ya-dist
 dzen.ru##div[class^="dzen-desktop__widgetContainer-"] div[class*=" dzen-desktop__"] > div[style^="padding-top:"]
 ://dzen.ru^$cookie=rec-tech
 ! Under the search
-dzen.ru##div[class*="--top-micro-app__"] > div[style$="position: relative; height: 0;"] > div[style^="margin-top:"] > div:not([style])
-dzen.ru#$#div[class*="--top-micro-app__"] > div[style$="position: relative; height: 0;"] { padding-top: 0 !important; }
+dzen.ru##div[id*="MicroRoot"] > div[style] div[id][class] > div[style*="position: relative; height:"]
 ! Banners in the feed
+!
+! dzen.ru + sportsdzen.ru
+dzen.ru,sportsdzen.ru#%#//scriptlet('trusted-set-constant', '__loaderType', 'retailMedia')
+dzen.ru,sportsdzen.ru#%#//scriptlet('set-constant', 'navigator.webdriver', 'true')
+dzen.ru,sportsdzen.ru#%#//scriptlet('abort-on-property-read', 'MRGtag')
+!
+! SportDzen
+||static.dzeninfra.ru/s3/zen-apps/$domain=sportsdzen.ru,jsonprune=\$.direct.ads
+||static.dzeninfra.ru/s3/zen-apps/$domain=sportsdzen.ru,jsonprune=\$.rtbAuctionInfo
+sportsdzen.ru##a[href*="winline.ru"]
+sportsdzen.ru##div[class^="news-"] > div[id*="_R-E-"]
+sportsdzen.ru##div[style*="static-onecloud.dzeninfra.ru/s3/zen-spec-ads/"]
 !
 ! Dzen News
 dzen.ru##div[class^="BrandingAdvert"]
@@ -930,7 +961,7 @@ dzen.ru##.news-app__content div[class*="__column_myTarget mg-grid__item"] div[cl
 !
 ! Ad in Dzen articles
 dzen.ru##div[class^="content--article-item__advertDoc2Doc-"]
-dzen.ru##div[class^="content--mascot-banner__"]
+dzen.ru##div[class^="content--mascot-banner-"]
 dzen.ru##div[class^="content--dzen-pro-article-banner"]
 [$path]dzen.ru##.feed__item article[class*="_is"]:not([class*="__card"]):not(:has(> div.short-video-carousel-view))
 dzen.ru##body:not(.page_article-editor) div[class^="article"][class*="holder"]
@@ -972,7 +1003,6 @@ mail.ru##div[data-logger="partnerNews"]
 mail.ru##.mailru-visibility-check
 mail.ru##div[class*="rb-slot_plug"]
 mail.ru,sportmail.ru##div[class*="m-fixed-panel__box"]
-mail.ru,sportmail.ru,~e.mail.ru,~my.mail.ru,~touch.mail.ru#%#//scriptlet('set-constant', 'Object.prototype.mimic', 'null')
 ! ad on main page
 @@||ad.mail.ru/adp/?_SITEZONE=$domain=mail.ru
 mail.ru#?#div[slot="main-column"] > *:matches-css(transition-property: box-shadow)
@@ -980,6 +1010,8 @@ mail.ru#?#div[slot="main-column"] > *:matches-css(transition-property: box-shado
 mail.ru##div[slot="main-column"] > article[class]:empty
 ||mail.ru/apic/$jsonprune=\$..json.result.body.direct
 mail.ru#$?#div[slot="main-column"] > *:has(*:matches-css(height:90px)) { remove: true; }
+||e.mail.ru^$replace=/"smokescreen":/"smokescreen_":/
+||e.mail.ru^$replace=/"adman-check-mradx-load":/"adman-check-mradx-load_":/
 !
 [$path]mail.ru#%#//scriptlet('json-prune', '[].slot')
 !
@@ -1132,6 +1164,8 @@ game4you.top,monna2.top,apad2.top,rustorka.com,rustorka.net,rustorkacom.lib,nayl
 @@/SidebarAds.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/report_ad.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 !
+@@||rustorka.com/begun.js
+rustorka.com#%#//scriptlet('abort-current-inline-script', 'document.documentElement.innerHTML', 'Пожалуйста')
 rustorka.com#%#//scriptlet('set-constant', 'document.write', 'undefined')
 rustorka.com$$div[id="outchilss"]
 rustorka.com$$script:contains(kot.png)
@@ -1378,11 +1412,12 @@ ya.ru##.i-mini-bem:has(> div[data-hydration-id] > div > div.direct-close-block)
 ya.ru##.main-home-banner
 !
 ! Yandex.Search
+yandex.*##.main__top > div.main__carousel
 ya.ru,yandex.*##div[id^="search-"] div[style="width:240px"]
 ya.ru,yandex.*###search-result-aside div[style="width:240px"]
 yandex.*##.SerpListFeature div.Skeleton_type_ad_search
 ya.ru,yandex.*##.DirectFeature
-ya.ru##div[data-hydration-id] > style + div[style^="--image-aspect-ratio:"]
+ya.ru,yandex.*##div[class^="main-home-"] > div[style^="--image-aspect-ratio:"]
 ||yandex.ru/search/_crpd/*/*/*_$script,replace=/\.?directBannerType//
 yandex.kz##.body__view > div[style^="--height-ratio:"]
 yandex.by##div[class^="body__"] > div[style^="--height-ratio:"]
@@ -1407,10 +1442,7 @@ ya.ru,yandex.*###search-result > li:has(> div.Bno_isPromoSnippet)
 ! inline search ads
 ya.ru,yandex.*###search-result > [class]:has(> div.Organic > div a[href*="_crpd"])
 ! the ad is on the right side, which is mostly non-reproducible
-[$path=/search]ya.ru,yandex.*##.content__right div[class][data-bem]:has(> div[class] div[class] > button[data-maukl*="advertiser"])
-[$path=/search]ya.ru,yandex.*##.content__right div[class][data-cid]:has(> div[data-vnl*='"renderTo"'])
-[$path=/search]ya.ru,yandex.*##.content__right div.serp-item:has(> div[data-state-id] span.LabelDirect)
-[$path=/search]ya.ru,yandex.*##.content__right div.serp-item:has(> div[data-vnl*='"nonceId"'])
+!
 ! in the dropdown list of the search suggestions
 ya.ru##form[role="search"] div[id^="suggest-list-"] > div[class*="__group "]:has(> div[data-suggest-counter] [data-clps-id] > div[class$="__item-warning_disclaimer"])
 ! In the search suggestions when typing
@@ -1478,6 +1510,8 @@ eda.yandex.ru##main > div[style^="margin-bottom:"]:has(> div > div > button + di
 ||yandex-pogoda.static-storage.net/*/*/*$script,replace=/adblock//
 !
 ! Yandex.Market
+market.yandex.ru##div[data-apiary-widget-name="@monetize/MainShowcase"]
+market.yandex.ru##div[data-apiary-widget-name="@monetize/HeroContentCarousel"]
 market.yandex.ru##div[data-apiary-widget-name="@monetize/HeroSlideshow"]
 market.yandex.ru##div[data-zone-name="heroBannerCarousel"]
 market.yandex.ru##div[data-apiary-widget-name="@marketfront/RecomAdv"]
@@ -1542,7 +1576,6 @@ docviewer.yandex.*##div[class^="pages_"] > div[class][id]:has(> div[class] + div
 !
 ! Yandex.Mail
 ||mail.yandex.$replace=/"(RIGHT_COLUMN_SCROLLER|DIRECT_LINE_CLASS|SYSTEM_CONTEXT_LINK|YANDEX_CONTEXT_ASYNC_CALLBACKS|JS_MAIN_RTB|BANNERS_CONTAINER_CLASS|JS_MESSAGES_DIRECT)":"((?:[^"\\]|\\.)*)"\,//
-||mail.yandex.*/*/*/*/*$replace=/.*"adIds":.*"imptrackers":.*//,xmlhttprequest,domain=mail.yandex.*
 mail.yandex.*##div[data-testid="content-header_container"] > div[class]:has(> div:only-child:empty)
 mail.yandex.*###js-layout-inner ~ div[class^="Loading-m__root--"]
 mail.yandex.*##.ComposeDoneScreen-Ads
@@ -1581,6 +1614,7 @@ yandex.ru##.NewbuildingsPromo
 ! Yandex.Travel
 !
 ! Yandex.Translate
+translate.yandex.ru##.side-block > div[id]:not([class]):has(> div[class]:not([id]) button[aria-label="Скрыть рекламу"])
 translate.yandex.*###sidebar-direct
 translate.yandex.*###dstCarouselSection:has(> div > a[target="_blank"])
 !
@@ -1626,6 +1660,10 @@ yandex.*##.stack > div[class^="sticky-"]
 [$path=/q]yandex.*##header ~ div#page > div[class]:not([id]) > div[class*=" "]:first-child + div[class*=" "] + div[class*=" "] > div[class] > div[style^="will-change:"] > div:not([class]) > div[class]:last-child
 [$path=/q]yandex.*#$?#body.page_qArticleRoute header ~ div#page > div[class]:not([id]) > div[class*=" "]:first-child + div[class*=" "] > section[class*=" "] > div[class] + div + div > span ~ div:not(:has(> div[class] button[data-role="button"] > svg)) { height: 0 !important; }
 [$path=/q]yandex.*#$?#body.page_qQuestionRoute header ~ div#page > div[class]:not([id]) > div[class*=" "]:first-child + div[class*=" "] > section[class*=" "] > div[class] + div + div > div[class] > span ~ div:not(:has(> div[class] button[data-role="button"] > svg)) { height: 0 !important; }
+!
+! Yandex.Alice
+alice.yandex.ru##.FuturisAdvTransactionSnippet
+alice.yandex.ru##.MessageBubble-Container_component_futurisAdOnly
 !
 ! Yandex.Internet
 yandex.*##.layout__banner
