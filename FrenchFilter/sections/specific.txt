@@ -8,12 +8,45 @@
 ! Incorrectly blocked domains can be excluded using regex(synchronize this regexp in all filters)
 /^(?!.*(mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|doodcdn.io|intensedebate.com|vixcloud.co|cdn.plyr.io|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|(\/\/|\.)vk\.com|yandex.|yastatic.net|ytimg.com|zencdn.net|player|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|imgsmail.ru|cloudflare.net|rabbitstream.net|alicdn.com|(\/\/|\.)x\.com)).*$/$third-party,script,_____,domain=scan-fr.cc
 ! Similar to regexp above, but using the denyallow modifier
-*$script,third-party,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|doodcdn.io|intensedebate.com|vixcloud.co|cdn.plyr.io|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|imgsmail.ru|cloudflare.net|rabbitstream.net|x.com|alicdn.com,_____,domain=dl-protect.link|zone-telechargement.*|fsmirror93.lol|sushiscan.st
+*$script,third-party,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|doodcdn.io|intensedebate.com|vixcloud.co|cdn.plyr.io|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|imgsmail.ru|cloudflare.net|rabbitstream.net|x.com|alicdn.com,_____,domain=dl-protect.link|zone-telechargement.*|fsmirror93.lol|sushiscan.st|flemmix.studio|flemmix.run|french-anime.com
 ! Similar to regexp above, but using the denyallow modifier and for xmlhttprequest
-$xmlhttprequest,third-party,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|doodcdn.io|intensedebate.com|vixcloud.co|cdn.plyr.io|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|imgsmail.ru|cloudflare.net|rabbitstream.net|x.com,_____,domain=zone-telechargement.*|raijin-scans.fr
+$xmlhttprequest,third-party,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|doodcdn.io|intensedebate.com|vixcloud.co|cdn.plyr.io|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|imgsmail.ru|cloudflare.net|rabbitstream.net|x.com,_____,domain=zone-telechargement.*|raijin-scans.fr|flemmix.studio|flemmix.run|french-anime.com
 !
 !
 !
+||fs3.site/js/aeeb11a2.js
+gamekult.com##.row--nmrg:has(> div > a[href^="https://bit.ly/"])
+vide-greniers.org##.agw-banner
+ici.radio-canada.ca##div[class^="_adBoxReset_"]
+webflix.surf,webflix.bio,webflix.*#%#//scriptlet('prevent-window-open', '_blank')
+french-anime.com,flemmix.*#%#//scriptlet('abort-on-property-read', '_glxPdFix')
+french-anime.com,flemmix.*#%#//scriptlet('abort-on-stack-trace', 'fetch', 'onerror')
+parismatch.com##.bg-pm-background-stronger:has(> div[data-ad-slot])
+parismatch.com#$#.flex > div.hero-wrapper { margin-top: 0 !important; }
+parismatch.com##div.top-below-sticky-header > div.bg-pm-background-stronger:has(> div[data-ad-slot])
+parismatch.com##div.flex-wrap > .lg\:shrink-0:has(> .top-below-sticky-header > div[data-ad-slot])
+parismatch.com##div.empty\:hidden
+macg.co##div.w-full.md\:block:has(> div[class^="Billboard_"])
+macg.co##img[alt="Publicité"]
+flemmix.land###ext-top-btns
+raenonx.cc##.w-full.overflow-hidden.outline-transparent > div[style^="height:"]
+lecrabeinfo.net##.-akcelo
+leboncoin.fr##div[class*="advertisingSlot"]
+guideautoweb.com##.ad-track
+guideautoweb.com##.ad-top-banner-wrapper
+tvanouvelles.ca##.tvai-ab-barre-div
+carbu.com###advert
+carbu.com##.fmsBanner
+||kxcdn.com/*_Banner300x250.$image,domain=carbu.com
+||cdn.helium1.net/js/v1/core.js$domain=reseauinternational.net
+flemmix.eu##.newmenu-double-stack
+marmiton.org##.adslot__container
+kami-labs.fr##div[id^="kl-ad-"]
+kami-labs.fr##div[class^="kl-fs-ad-"]
+||kami-labs.fr/wp-content/uploads/*/ad-
+||kami-labs.fr/wp-content/plugins/autoarticle-receiver/assets/js/house-ads.js
+||kami-labs.fr/wp-content/plugins/autoarticle-receiver/assets/js/ads-widget.js
+footmercato.net##.article__iframe--dailymotion-sticky
 femmeactuelle.fr##.article-outbrain
 femmeactuelle.fr##div[class]:has(>[data-placeholdertext] + div:last-child)
 femmeactuelle.fr##div[class*=" "]:has(>[data-introtext])
@@ -93,8 +126,8 @@ hentaivost.fr#%#//scriptlet('remove-node-text', 'script', '__ADX_slot_id')
 hentaivost.fr$$script:contains(__ADX_slot_id)
 hentaivost.fr##.navbar-nav > li[id^="nav-menu-item-"] > a:not([href^="https://hentaivost.fr/"])
 ||hentaivost.fr/detect.js
-||gupload.xyz/data/head/script.php
-||gupload.xyz/vast/
+||gupload.*/data/head/script.php
+||gupload.*/vast/
 zone-telechargement.al##.body-clickable
 qwant.com#%#//scriptlet('json-prune', 'data.result.items.sidebar.[-].type.[=].advertiser_ads', 'data.search_id')
 qwant.com##.is-sidebar > div[class*=" "]:has(img[data-testid="advertiserAdsImage"])
@@ -151,7 +184,7 @@ autoplus.fr###text-66
 autoplus.fr###text-16
 enigme-facile.fr##div[id^="customhtml-"]:has(> center > .pepsia_player)
 lanouvellerepublique.fr##.dfp
-slate.fr,journaldesseniors.20minutes.fr##.ad
+7jours.ca,lesacdechips.com,pesesurstart.com,silo57.ca,24heures.ca,clindoeil.ca,billie.ca,24heures.ca,salutbonjour.ca,slate.fr,journaldesseniors.20minutes.fr##.ad
 letribunaldunet.fr##div[class^="code-block code-block-"][style^="margin:"]
 vidal.fr##.content-gam
 1jour1film.*#%#//scriptlet('remove-attr', 'href', '#clickfakeplayer')
@@ -174,7 +207,7 @@ lefigaro.fr#?#.fig-footer-ranking > div.fig-grid4:has(> span.fig-grid4__main-tit
 ||widget.betin.ai/get/geny
 futura-sciences.com##.ad-parent-billboard
 futura-sciences.com##.ad-parent-halfpage
-coupdepouce.com,tvaplus.ca##div[data-testid="ad-container"]
+qub.ca,tvasports.ca,coupdepouce.com,tvaplus.ca##div[data-testid="ad-container"]
 tesla-mag.com##.sidebar-inner-wrap > section[id^="block-"]
 dealabs.com##div[id$="FuseZonePortal"]
 moneyvox.fr##.main div[class]:has(> img[mam-campaign="Ban"])
@@ -785,9 +818,6 @@ empire-streamz.fr,empire-streaming.*,empire-stream.*##.hover-ads-interval
 ! It's required to block service worker, otherwise extension does not inject some rules into iframes
 ||empire-streaming.*/serviceWorker.js
 !
-! https://github.com/AdguardTeam/AdguardFilters/issues/133960
-! TODO: remove when it will be fixed in Liste FR
-/neads.$domain=~neads.io|~neads.co
 ! https://github.com/AdguardTeam/AdguardFilters/issues/95052
 ! A service worker loads all request using fetch, so all requests are detected as a xmlhttprequest and a rule like this:
 ! "$third-party,xmlhttprequest,domain=...|fmovie..." causes that these requests are blocked.
