@@ -18,6 +18,7 @@
 !
 ! NOTE: Specific apps
 !
+||matk.temu.com^
 ||web.facebook.com^$app=com.teslacoilsw.launcher
 ||tracking.ibotta-classic.ipn-ops.net^$app=com.ibotta.android
 ||firebaselogging-pa.googleapis.com^$app=com.sampleapp
@@ -39,6 +40,7 @@ $app=com.miui.analytics
 ||ntracker-collector.naver.com^
 ||ace.naver.com^
 ! xiaomi
+||fxltsbl.com^
 ||authbe.sec.intl.miui.com^
 ||flash.sec.intl.miui.com^
 ||api.setting.intl.miui.com^
@@ -101,6 +103,7 @@ $app=com.miui.analytics
 dynamic-report-api.appsflyersdk.com^
 ||privacy-sandbox.appsflyersdk.com^
 -pia.appsflyersdk.com^
+.skadsdkless.appsflyersdk.com^
 -skadsdkless.appsflyersdk.com^
 -adrevenue.appsflyersdk.com^
 -attr.appsflyersdk.com^
@@ -158,7 +161,6 @@ dlsdk.appsflyer.com^
 ||co.vaicore.site^
 ||co.vaicore.xyz^
 ||int.akisinn.info^
-||int.akisinn.me^
 ||int.akisinn.site^
 ||int.dewrain.life^
 ||int.dewrain.site^
@@ -166,12 +168,29 @@ dlsdk.appsflyer.com^
 ||int.vaicore.site^
 ||int.vaicore.store^
 ||int.vaicore.xyz^
-||int.vlancaa.site^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
 !
 ! NOTE: Regular rules
 !
+||classify-app-in.allawnos.com^
+||logging.zozo.com^
+||model-api.learnings.ai^
+||appmetrica.sovcombank.ru^
+||pp3-sdkdata-v2.profilepassport.jp^
+||lw-c-log.lastwarapp.net^
+||mkt.supercell.com^
+||collector.snowplow.supercell.com^
+||api-abtest-cdn.learnings.ai^
+||mobile-telemetry.multiball.forzafootball.net^
+||gpskeeper.popinfo.jp^
+||api-sdk-tracking.beaconbank.jp^
+||api-sdk.beaconbank.jp^
+||stream-log.profilepassport.jp^
+||nt-stream-log.profilepassport.jp^
+||pp3-sdk-api.profilepassport.jp^
+||pp3-sdkdata-v2-ut.profilepassport.jp^
+||metrics.li^
 ||bid.ctv.house^
 ||log.calomeal.com^
 ||visit-server.inmobi-choice.io^
@@ -219,7 +238,6 @@ dlsdk.appsflyer.com^
 ||beacon.ztgame.com^
 ||api-log-upload.wenext.technology^
 ||events-noneu.truecaller.com^
-||log-*.isnssdk.com^
 ||profiler-collector.dalyfeds.com^
 ||reporttk.com^
 ||log-*.isnssdk.com^
@@ -303,7 +321,6 @@ dlsdk.appsflyer.com^
 ||news-sports-events.apple.com^
 ||track.applicaster.com^
 ||hb-mob2.optiword.com^
-||tracking.geo.*.amazonaws.com^
 ||telemetry.doxo.com^
 ||sensorsdata-datasink.stardust-tv.com^
 ||event-api-cs.stardust-tv.com^
@@ -330,7 +347,6 @@ dlsdk.appsflyer.com^
 ||track-*.hungrypanda.co^
 ||trace-*.hungrypanda.co^
 ||ihmonitor.luckincoffee.us^
-||use-trk.monetune.com^
 ||telemetry.sdk.inmobi.com^
 ||collector-*.perimeterx.net^
 ||unisdk.proxima.nie.easebar.com^
@@ -350,7 +366,6 @@ dlsdk.appsflyer.com^
 ||perseus-productanalytics.deliveryhero.net^
 ||iguazu.doordash.com^
 ||otel-mobile.doordash.com^
-||stat.apfgexfusion.com^
 ||event.bigkeyboardeasyphone.com^
 ||events-api.lyrebirdstudio.net^
 ||log.pdfbookeditor.live^
@@ -389,7 +404,6 @@ dlsdk.appsflyer.com^
 ||stats.*.rongnav.com^
 ||log.wigoliv.work^
 ||tracking.affattr.com^
-||log.suddenclean.com^
 ||infinario.com^
 ||log.phonefreshfix.live^
 ||log-mediation.easemobi.net^
@@ -580,7 +594,6 @@ d4?appid*type*
 ||browser.events.data.microsoft.com^$app=com.microsoft.bing
 ||mobile.events.data.microsoft.com^$app=com.microsoft.bing
 ||braveglobal.tv^
-||mssdk-boot.cpacutapi.com^
 ||collect.ureca-lab.com^
 ||api.abcsinsights.com^
 ||tracking.carbonatixaudio.com^
@@ -611,7 +624,6 @@ d4?appid*type*
 ||impression.link^
 ||rm.aarki.net^
 ||use-cr.svr-algorix.com^
-||gnsnpaw.com^
 ||log.jackpotmasterslots.com^
 ||jpush.io^
 ||datacollector-drru.dt.dbankcloud.ru^
@@ -682,21 +694,16 @@ d4?appid*type*
 ||ads-image.production-public.tubi.io^
 ||user-signals.production-public.tubi.io^
 ||sonar*.xy.fbcdn.net^
-||mob2.healthtrackergroup.com^
 ||insights-categorizer-noneu.truecaller.com^
 ||event-dot-learning-piano.appspot.com^
 ||log.cleanertoolboxonline.live^
 ||amplitude.life360.com^
 ||events.swiftlycontent.net^
-||log.cleandesigner.live^
 ||mob2.healthapplines.com^
 ||client-telemetry.hingeprod.net^
 ||events-api.towneers.prod.data.krmt.io^
 ||event.karrotmarket.com^
 ||iot-in-logser.realme.com^
-||push-api.topaz-analytics.com^
-||analytics.wildlifestudios.com^
-||opentelemetry-collector.shared-services.us-east-1.general.prod.wildlife.io^
 ||rabbit.meitustat.com^
 ||mediation.mwmadnetworks.com^
 ||meitustat.com^
@@ -712,7 +719,6 @@ d4?appid*type*
 ||opentelemetry-collector.shared-services.us-east-1.general.prod.wildlife.io^
 ||log-verify.mob.com^
 ||app-analytics-services.com^
-||sg.log.ulivetv.net^
 ||events.funnelish.com^
 ||analytics.app.funnelish.com^
 ||analytics.starmakerstudios.com^
@@ -745,8 +751,6 @@ d4?appid*type*
 ||event-collector.moviesanywhere.com^
 ||us-east-1.paa-reporting-advertising.amazon^
 ||analytics.nianticlabs.com^
-||tracker.ulivetv.net^
-||trackernew.ulivetv.net^
 ||gamestats.easybrain.com^
 ||am.yahoo.co.jp^
 ||b99.yahoo.co.jp^
@@ -769,7 +773,6 @@ d4?appid*type*
 ||events.prd.api.discomax.com^
 ||events.betterhelp.com^
 ||analytics-gateway.delta.dp.lightricks.com^
-||log.bloodsugars.live^
 ||logservice1.dbankcloud.cn^
 ||open.oneplus.net^
 ||analytics-api.samsunghealthcn.com^
@@ -787,7 +790,6 @@ d4?appid*type*
 ||cws-hulu.conviva.com^
 ||vik-analytics.moonactive.net^
 ||report.apkpure.net^
-||report.*.gbqofs.io^
 ||grs.hicloud.com^
 ||logbak.hicloud.com^
 ||iot-eu-logser.realme.com^
@@ -806,6 +808,7 @@ d4?appid*type*
 ||conff.dc.oppomobile.com^
 ||dragate.dc.oppomobile.com^
 ||esa-reg-eup.myoppo.com^
+||obus-conf-in.heytapmobile.com^
 ||obus-in.dc.heytapmobile.com^
 ||adx-in.ads.heytapmobile.com^
 ||dragate-in-dc.heytapmobile.com^
@@ -823,7 +826,6 @@ d4?appid*type*
 ||h-adashx4ae.ut.taobao.com^
 ||audid-api.taobao.com^
 ||analytics.ff.avast.com^
-||node.aibeacon.jp^
 ||wsmetrics.batch.com^
 ||log.isnssdk.com^
 ||log-tb.isnssdk.com^
@@ -1141,10 +1143,7 @@ d4?appid*type*
 ||ilyonanalytics.herokuapp.com^
 ||gcm.ksmobile.com^
 ||ninja.onap.io^
-||sdk.stats-locations.com^
 ||config.safedk.com^
-||elephantdata.net^
-||sdks.stats-locations.com^
 ||imp.startappservice.com^
 ||ploy.batmobi.net^
 ||an.batmobi.net^
@@ -1359,7 +1358,6 @@ d4?appid*type*
 !
 ! UC Browser
 ||woodpecker.uc.cn^
-||track.uc.cn^
 ||applog.uc.cn^
 ||dispatcher.upmc.uc.cn^
 ||gjapplog.uc.cn^
