@@ -12,6 +12,7 @@
 /firebase-messaging-compat.js$domain=hellobacsi.com|fotospor.com.tr
 /firebase-messaging-init.js$domain=ziare.com|business24.ro
 /firebase-messaging-sw.js$domain=club.autodoc.*|m24.ru|misbar.com
+/firebase-app-compat.js$domain=russiatoday.ru
 !
 ! Disabling of push-notifications
 !
@@ -25,6 +26,35 @@ macwelt.de,pcwelt.de#%#//scriptlet("set-constant", "firebase.messaging", "noopFu
 !
 ! SECTION: Push notifications - Regular rules
 !
+||nubiapage.com/push-sdk/
+shiftdelete.net##.sd-push
+moinvolkspark.de###mvPushPrompt
+bitcoin.pl##div[data-testid="pasek-push"]
+c-o-k.ru##.cok-push-panel
+fan.books.rakuten.co.jp#%#//scriptlet('set-local-storage-item', 'firstBannerClosed', 'true')
+||epiotrkow.pl/build/theme/epiotrkow/js/push-prompt.js
+indiatimes.com,maharashtratimes.com##.topNotification
+footyheadlines.com##.push-badge
+viciados.net##.vp-fim
+kari.com##section[aria-label="Подписка на уведомления"]
+dramadizilerim1.com###instantPushModal
+dramadizilerim1.com###floatingPushBell
+aljazeera.com##.nudge
+made-in-china.com##div[faw-module="push_subscribe"]
+turizmguncel.com##div[aria-label="Bildirim izni"]
+r7.com#%#//scriptlet('set-cookie', 'push_notification_denied', 'true')
+inyourarea.co.uk##div[data-event="OneSignal Notification Prompt_Displayed"]
+tatilsepeti.com##.pc-webpush-overlay
+manutd.com#%#//scriptlet('trusted-set-local-storage-item', 'braze_push_primer_dismissed', '$now$')
+tgrthaber.com##.tgrt-push-overlay
+poznan.pl###web-push-footer
+mp3semti.com##body > div.bldrmAcik
+||bfm.ru/push-subscribe.js
+tomarnarede.pt##.notification-master-subscribe
+cmjornal.pt##.container_book_push
+||pasazer.com/push-subscribe.js
+stiga.com##.am-notification-wrapper
+/static/js/medya-push.js$domain=haberler.com|sondakika.com
 meteoweb.eu#$##notificationModal { display: none !important; }
 meteoweb.eu#$#.modal-backdrop { display: none !important; }
 meteoweb.eu#$#body { overflow: visible !important; padding-right: 0 !important; }
@@ -196,7 +226,6 @@ mail.proton.me#?#.content-container > div[role="alert"]:has(> div > button:conta
 ||js.appboycdn.com/web-sdk/*/service-worker.js
 tetsudo.com##.push-notification-banner
 starwalk.space###root > div[style="transform: translateY(0px); opacity: 1;"]
-e.mail.ru###octavius-notify-tamagotchi
 haberler.com###notification-popup
 ||smocca.jp/assets/api/ask_notification_permission
 sdccollege.com##.ribbon-pop
@@ -396,7 +425,7 @@ timesofindia.indiatimes.com##.bluy8
 ||community.gemeinsamerleben.com/OneSignalSDKWorker.js$script,redirect=noopjs,important
 ||piano.io/public/sdk/$domain=pravda.com.ua
 ||drevostavitel.cz/js/notification
-cgmagonline.com,gamerevolution.com,comingsoon.net##div[data-spot-im-shadow-host="floating-bell"]
+weather.com,cgmagonline.com,gamerevolution.com,comingsoon.net##div[data-spot-im-shadow-host="floating-bell"]
 mundodeportivo.com,lavanguardia.com###gg-alert
 ||cdn.dataroid.com/sdk/web/dataroid-websdk.js
 ||vr4you.net/sw.js
@@ -439,7 +468,7 @@ insider.com##.notification-prompt-wrapper
 ficbook.net#$##notificationsSubscribeModal { display: none !important; }
 ficbook.net#$#body { overflow: visible !important; padding-right: 0 !important; }
 ficbook.net#$##notificationsSubscribeModal ~ .modal-backdrop { display: none !important; }
-eisamay.com,samayam.com,indiatimes.com##.notification_popup
+economictimes.com,eisamay.com,samayam.com,indiatimes.com##.notification_popup
 ||149.56.24.226/service-worker.js
 ||fahrradmagazin.net/p/app.js
 ||careerindex.jp/templates/push_notification
@@ -779,7 +808,7 @@ trinixy.ru##.b-notification-push
 turkuvazradyolar.com,anews.com.tr,yeniasir.com.tr,aspor.com.tr,fikriyat.com,ahaber.com.tr,sabah.com.tr##.notBar
 haberturk.com##.notifacition-area
 haber7.com##.notification-box
-chitai-gorod.ru,firstwefeast.com,complex.com,ifunny.co,teatroporno.com,antena3.ro,webtekno.com##.push-notification
+speedtest.ru,chitai-gorod.ru,firstwefeast.com,complex.com,ifunny.co,teatroporno.com,antena3.ro,webtekno.com##.push-notification
 inside-digital.de,sanalbasin.com##.push-wrapper
 kommersant.ru##.push_notification
 apkdayi.com##.subsbar
@@ -810,6 +839,8 @@ officelife.media#$##subscribePushModal { display: none !important; }
 officelife.media#$##subscribePushModal ~ div.modal-backdrop { display: none !important; }
 officelife.media#$#body { overflow: visible !important; }
 filmweb.pl#%#//scriptlet("abort-on-property-read", "webPushPublicKey")
+!+ NOT_OPTIMIZED
+dom.ria.com##div[class^="PopupNotificationsComponent__Wrapper"]
 !+ NOT_OPTIMIZED
 armeniasputnik.am,sputniknewslv.com##.modal-push
 !+ NOT_OPTIMIZED
