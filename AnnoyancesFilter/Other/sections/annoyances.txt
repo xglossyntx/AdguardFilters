@@ -30,6 +30,64 @@ instagram.com##._aagw:empty
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248301
+onedio.com##article > div:has(> div.my-4 > section > nav[aria-label="İlgili yayın akışı bağlantıları"])
+onedio.com##article > a.kesfet_promotion ~ section.entry--oio-embed
+! https://github.com/AdguardTeam/AdguardFilters/issues/247222
+kompas.com##iframe[data-src^="https://widget.kompas.com/survey"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/247587
+! https://github.com/AdguardTeam/AdguardFilters/issues/247611
+goguynet.jp##div.rightBlock .sideBox01 > p.sideInfo
+goguynet.jp##.mamorioh-amazon-ideas
+! https://github.com/AdguardTeam/AdguardFilters/issues/246818
+daily.co.jp##.kb-promo
+! https://github.com/AdguardTeam/AdguardFilters/issues/245803
+aljazeera.com##.more-on
+! https://github.com/AdguardTeam/AdguardFilters/issues/245805
+businessinsider.com##.recommendedArticles
+! https://github.com/AdguardTeam/AdguardFilters/issues/246608
+489.fm###rightContents > ul.sakuraBnr[style="margin-top: 15px;"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/246750
+tgrthaber.com##div[data-stick-after-seen]
+! https://github.com/AdguardTeam/AdguardFilters/issues/245801
+reporteri.net##.not-prose
+! https://github.com/AdguardTeam/AdguardFilters/issues/245875
+tg24.sky.it#%#//scriptlet('prevent-addEventListener', 'scroll', 'handlePageScroll')
+tg24.sky.it#%#//scriptlet('prevent-constructor', 'IntersectionObserver', 'getStickyThreshold')
+! https://github.com/AdguardTeam/AdguardFilters/issues/245706
+minhaoperadora.com.br###mo-floating-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/245636
+24tv.ua##section[app-article-fuel]
+! https://github.com/AdguardTeam/AdguardFilters/issues/245392
+tanstack.com##.flex.group\/rail
+! https://github.com/AdguardTeam/AdguardFilters/issues/245529
+bigpara.hurriyet.com.tr##.interested-widget
+hurriyet.com.tr##.news-flash
+! https://github.com/AdguardTeam/AdguardFilters/issues/245453
+genesis-clinic.com.ua##.quick-contacts
+! https://github.com/AdguardTeam/AdguardFilters/issues/244804
+ohprint.me##aside[aria-label="공지 배너"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/244696
+gfoodd.com##div.entry-content > div[style] > div.amazon-item-box
+! https://github.com/AdguardTeam/AdguardFilters/issues/244655
+decrypt.co##div.mb-4 > div.dark\:text-white:has(> div[class] > a[href="/price/zcash"])
+decrypt.co##div.grid > div.overflow-hidden:has(> div.flex > a[href="/bitcoin"])
+decrypt.co##a[href^="https://myriad.markets/events/"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/244964
+timesofindia.indiatimes.com##.js_tbl_article > .clearfix > div:not([data-pos]):not([data-type]):has(textarea[placeholder="Join the conversation"])
+! https://github.com/AdguardTeam/AdguardFilters/issues/244876
+oricon.co.jp#$##sticky > div.sticky-right-column1:has(> div.stickyfill > div[style^="margin-bottom:"] > div[id^="div-gpt-ad"]) { min-height: 0 !important; }
+! https://github.com/AdguardTeam/AdguardFilters/issues/244437
+! login popup 5 times after opening some positions
+bzpp.co.kr#%#//scriptlet('remove-cookie', 'joinPopupCount')
+! https://github.com/AdguardTeam/AdguardFilters/issues/244754
+douban.com###landing-bar
+! abcnews - related articles
+abcnews.com###FITTArticle > .FITT_Article_main div[data-testid="prism-article-body"] > div[class]:has(> div > div[data-testid="prism-card"])
+! https://github.com/AdguardTeam/AdguardFilters/issues/242313
+milliard.tatar##.main__icons__dzen
+! https://github.com/AdguardTeam/AdguardFilters/issues/242078
+otonano-shumatsu.com##.article_news a[href^="https://page.line.me/oa-oto-shu?"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240263
 comparema.ru##.timeout__vw-location-topright
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241301
@@ -89,7 +147,6 @@ bing.com##body#bpage:not(.ShowSelAns) #copans_container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/233688
 ||catbox.moe/resources/pic.js
 ! sporx.com - animated AI summary
-m.sporx.com###sporxAiBox
 sporx.com##.sporx-ai-box
 ! https://github.com/AdguardTeam/AdguardFilters/issues/233631
 gbnews.com##.trending-wrapper
@@ -130,8 +187,8 @@ muyinteresante.okdiario.com#%#//scriptlet('prevent-addEventListener', 'scroll', 
 muyinteresante.okdiario.com#%#(()=>{const t={construct:(t,e,n)=>{const r=e[0],o=r?.toString(),c=o?.includes("if(null==e?void 0:e.length)");return c&&(e[0]=()=>{}),Reflect.construct(t,e,n)}};window.IntersectionObserver=new Proxy(window.IntersectionObserver,t)})();
 ! https://github.com/AdguardTeam/AdguardFilters/issues/230145
 wccftech.com##.post-google
-! Future Publishing Limited Quay House
-fourfourtwo.com,musicradar.com,gardeningknowhow.com,techradar.com,gamesradar.com,livescience.com,windowscentral.com,pcgamer.com,tomshardware.com##aside[data-mrf-recirculation="Trending Bar"]
+! Future Publishing Limited Quay House / Future PLC
+##aside[data-mrf-recirculation="Trending Bar"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/229386
 thecode.media##.main-social-banner
 ! https://github.com/AdguardTeam/AdguardFilters/issues/228524
@@ -299,9 +356,7 @@ forbes.com#$##forbes-dv { display: none !important; }
 ctvnews.ca##.b-alert-bar-wrapper-custom
 ! Google Search - AI Overview
 google.*##div:not([role]) > div[data-hveid] div[style^="margin-bottom:"][data-hveid]:has(div[id^="folsrch"])
-google.*##style + div[data-mcpr][style^="margin-bottom:"]:has(div[data-async-type="folsrch"])
-google.*##style + div[data-mcpr][style^="margin-bottom:"] div[data-async-type="folsrch"]
-google.*##div[data-lhcontainer="1"][eid][data-ved] > div > div > div[jsname] > div[style="display:contents"]
+google.*##div[style^="margin-bottom:"] > div[style^="font-family:Google Sans,"][style*="position:relative"]:has(div[data-async-type="folsrch"])
 ://www.google.*/async/folsrch?*&async=_basejs:*,_basecomb:*&q=$xmlhttprequest
 google.*##div[data-q][data-al]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/197075
@@ -684,11 +739,6 @@ fanyi.youdao.com##.banner
 dailyknicks.com##.fs-daily
 ! https://github.com/AdguardTeam/AdguardFilters/issues/162169
 jewishboston.com##.newsletter-article-wrap
-! https://github.com/AdguardTeam/AdguardFilters/issues/161509
-! https://github.com/AdguardTeam/AdguardFilters/issues/161508
-! https://github.com/AdguardTeam/AdguardFilters/issues/161507
-! https://github.com/AdguardTeam/AdguardFilters/issues/161506
-gidahatti.com,kanalben.com,kibrispostasi.com,patronlardunyasi.com##a[href^="https://news.google.com/publications/"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/161252
 usatoday.com##.static_email_sign_up
 ! https://github.com/AdguardTeam/AdguardFilters/issues/161226
@@ -1109,6 +1159,7 @@ myiptvforum.com##a[href="https://myiptvforum.com/paid-ads/"] > img
 golem.de##.go-newsletter-box-container
 ! golem.de - job elements
 golem.de##.go-teaser-block--career
+golem.de##.go-grid:has(> .go-teaser-block--career:first-child + .go-teaser-block--career:last-child):not(#main)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/126279
 gitee.com##.register-guide
 ! https://github.com/AdguardTeam/AdguardFilters/issues/125864
@@ -1196,8 +1247,6 @@ football-tribe.com##.dugout
 football-tribe.com##.dugout_video_cont
 besoccer.com##.dugout-wrapper
 ||embed.dugout.com^$script,third-party,domain=~sportowefakty.wp.pl|~ultra-soccer.jp|~fcbinside.com
-! https://github.com/AdguardTeam/AdguardFilters/issues/117432
-cureco.jp##object[width="640"][height="480"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/116397
 ais.th##.container_float_shop
 ||ais.th/asset_index2020/js/chat_and_shop.js
@@ -1560,6 +1609,8 @@ thebell.io##.arena-cut-grey
 rosbalt.ru##.rkngov
 vtimes.io##.article__fa-disclaimer
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/246552#issuecomment-6730201090
+coupang.com###coupang-banner
 ! https://github.com/AdguardTeam/AdguardFilters/issues/91421
 thesimpledollar.com##.compare-quotes-widget--sidebar
 ! https://github.com/AdguardTeam/AdguardFilters/issues/91728
@@ -1817,10 +1868,10 @@ odysee.com##.file-page__secondary-content > div > div.notice-message
 ! https://github.com/AdguardTeam/AdguardFilters/issues/80281
 nickles.de#%#//scriptlet('set-constant', 'Nickles.Consent.show', 'noopFunc')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/136370
-tvn.pl#%#//scriptlet("json-prune", "options.auto_play")
+tvn.pl#%#//scriptlet("json-prune", "options.auto_play playlist.options.auto_play")
 tvn.pl#%#//scriptlet("json-prune", "playlist.options.auto_play_when_visible")
 ! https://github.com/AdguardTeam/AdguardFilters/issues/78228
-tvn24.pl#%#//scriptlet("json-prune", "options.auto_play")
+tvn24.pl#%#//scriptlet("json-prune", "options.auto_play playlist.options.auto_play")
 ! https://github.com/AdguardTeam/AdguardFilters/issues/76406
 ! https://github.com/AdguardTeam/AdguardFilters/issues/108953
 ||cdn.viqeo.tv/js/vq_starter.js$domain=teleprogramma.pro|coop-land.ru|om1.ru|pravda.ru
@@ -2840,11 +2891,11 @@ facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion##div
 x.facebook.com,beta.facebook.com,alpha.facebook.com,d.facebook.com##article[data-ft*="quick_promotion_id"]
 m.facebook.com,beta.facebook.com,alpha.facebook.com##article[data-store*="quick_promotion_id"]
 ! "Suggestions for you"
-facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#!function(){var e=new MutationObserver(function(){document.querySelectorAll('div[id^="substream_"] div[id^="hyperfeed_story_id"]').forEach(function(e){var n=e.querySelectorAll(".userContentWrapper > div[class] > div[class] > div[class]"),o=e.querySelectorAll(".userContentWrapper > div[class] > div > div span");if("display: none !important;"!=e.getAttribute("style")){if(0<n.length&&n[0].innerText.contains("Suggested")){console.log("--------"),t+=1;var l=e.querySelectorAll("a[href]")[2].innerText;console.log("Annoyance hidden from: "+l),console.log("Total annoyances Hidden: "+t),console.log("F length: "+n.length),console.log("--------"),e.style="display:none!important;"}if(0<o.length&&o[0].innerText.contains("People you may know"))console.log("--------"),t+=1,""==(l=e.querySelectorAll("a[href]")[2].innerText)&&(l="Facebook"),console.log("Annoyance hidden from: "+l),console.log("Total annoyances Hidden: "+t),console.log("F length: "+n.length),console.log("--------"),e.style="display:none!important;"}})}),t=0;e.observe(document,{childList:!0,subtree:!0})}();
+! facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#!function(){var e=new MutationObserver(function(){document.querySelectorAll('div[id^="substream_"] div[id^="hyperfeed_story_id"]').forEach(function(e){var n=e.querySelectorAll(".userContentWrapper > div[class] > div[class] > div[class]"),o=e.querySelectorAll(".userContentWrapper > div[class] > div > div span");if("display: none !important;"!=e.getAttribute("style")){if(0<n.length&&n[0].innerText.contains("Suggested")){console.log("--------"),t+=1;var l=e.querySelectorAll("a[href]")[2].innerText;console.log("Annoyance hidden from: "+l),console.log("Total annoyances Hidden: "+t),console.log("F length: "+n.length),console.log("--------"),e.style="display:none!important;"}if(0<o.length&&o[0].innerText.contains("People you may know"))console.log("--------"),t+=1,""==(l=e.querySelectorAll("a[href]")[2].innerText)&&(l="Facebook"),console.log("Annoyance hidden from: "+l),console.log("Total annoyances Hidden: "+t),console.log("F length: "+n.length),console.log("--------"),e.style="display:none!important;"}})}),t=0;e.observe(document,{childList:!0,subtree:!0})}();
 ! The rule below causes that content is not displayed in some cases
 ! facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#!function(){var b=0,d=[];new MutationObserver(function(){document.querySelectorAll("div[data-pagelet^=\"FeedUnit\"]:not([style*=\"display: none\"]), div[role=\"feed\"] > div:not([style*=\"display: none\"]), #ssrb_feed_start + div > div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div span > h3 ~ div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div h3~ div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div h3 ~ div > div[class]:not([style*=\"display: none\"]), div[role=\"main\"] div > h3 ~ div > div[class]:not([style*=\"display: none\"])").forEach(function(e){if(e.innerText.contains("Suggested for you")) {b++,e.style="display: none !important;";var f=e.querySelector("a[href][aria-label]:not([aria-hidden])");f&&(d.push(["Suggested post blocked based on text ["+b+"] -> "+f.ariaLabel]),console.table(d))};Object.keys(e).forEach(function(a){if(a.includes("__reactEvents")||a.includes("__reactProps")){a=e[a];try{if(a.children?.props?.category?.includes("ENGAGEMENT")||a.children?.props?.children?.props?.category?.includes("ENGAGEMENT")||a.children?.props?.children?.props?.feedEdge?.category?.includes("ENGAGEMENT")){b++,e.style="display: none !important;";var f=e.querySelector("a[href][aria-label]:not([aria-hidden])");f&&(d.push(["Suggested post blocked based on property ["+b+"] -> "+f.ariaLabel]),console.table(d))}}catch(a){}}})})}).observe(document,{childList:!0,subtree:!0})}();
-facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#new MutationObserver(function(){document.querySelectorAll('div[role="feed"] > div[data-pagelet^="FeedUnit"] > div[class]:not([style*="height"])').forEach(function(e){"display: none !important;"==e.getAttribute("style")||e.classList.contains("hidden_elem")||e.querySelectorAll("div[aria-posinset] div[style] div[class] > div[class] > div[class] > div[class] > span")[0].innerText.contains("Suggested for you")&&(console.log("--------"),console.log("Annoyances hidden (Suggested for you)"),e.style="display:none!important;")})}).observe(document,{childList:!0,subtree:!0});
-t.facebook.com#%#new MutationObserver(function(){document.querySelectorAll('div[role="feed"] > span').forEach(function(e){"display: none !important;"==e.getAttribute("style")||e.classList.contains("hidden_elem")||e.querySelectorAll("div[aria-posinset] div[style] div[class] > div[class] > div[class] > div[class] > span")[0].innerText.contains("Suggested for you")&&(console.log("--------"),console.log("Annoyances hidden (Suggested for you)"),e.style="display:none!important;")})}).observe(document,{childList:!0,subtree:!0});
+! facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#new MutationObserver(function(){document.querySelectorAll('div[role="feed"] > div[data-pagelet^="FeedUnit"] > div[class]:not([style*="height"])').forEach(function(e){"display: none !important;"==e.getAttribute("style")||e.classList.contains("hidden_elem")||e.querySelectorAll("div[aria-posinset] div[style] div[class] > div[class] > div[class] > div[class] > span")[0].innerText.contains("Suggested for you")&&(console.log("--------"),console.log("Annoyances hidden (Suggested for you)"),e.style="display:none!important;")})}).observe(document,{childList:!0,subtree:!0});
+! t.facebook.com#%#new MutationObserver(function(){document.querySelectorAll('div[role="feed"] > span').forEach(function(e){"display: none !important;"==e.getAttribute("style")||e.classList.contains("hidden_elem")||e.querySelectorAll("div[aria-posinset] div[style] div[class] > div[class] > div[class] > div[class] > span")[0].innerText.contains("Suggested for you")&&(console.log("--------"),console.log("Annoyances hidden (Suggested for you)"),e.style="display:none!important;")})}).observe(document,{childList:!0,subtree:!0});
 !! mobile
 mobile.facebook.com,alpha.facebook.com,m.facebook.com##article[data-xt*="originated_from_recommendation"]
 x.facebook.com##article[data-store*="originated_from_recommendation"]
@@ -2898,7 +2949,7 @@ m.facebook.com##div[data-type="vscroller"] > div[data-mcomponent="MContainer"][s
 ! Suggested videos in timeline after starting a video
 m.facebook.com#?#div[data-mcomponent="MContainer"] > div[data-mcomponent="MContainer"]:has(> div[data-mcomponent="TextArea"] > div > .native-text:contains(Sugggested Videos))
 ! Reels and short videos
-facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#!function(){var b=0,d=[];new MutationObserver(function(){document.querySelectorAll("#ssrb_feed_start + div > div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div span > h3 ~ div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div h3~ div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div h3 ~ div > div[class]:not([style*=\"display: none\"]), div[role=\"main\"] div > h3 ~ div > div[class]:not([style*=\"display: none\"])").forEach(function(e){Object.keys(e).forEach(function(a){if(a.includes("__reactEvents")||a.includes("__reactProps")){a=e[a];try{if(a.children?.props?.category?.includes("SHOWCASE")||a.children?.props?.children?.props?.category?.includes("SHOWCASE")||a.children?.props?.children?.props?.feedEdge?.category?.includes("SHOWCASE")||a.children?.props?.category?.includes("FB_SHORTS")||a.children?.props?.children?.props?.category?.includes("FB_SHORTS")||a.children?.props?.children?.props?.feedEdge?.category?.includes("FB_SHORTS")){b++,e.style="display: none !important;";var f=e.querySelector("a[href][aria-label]:not([aria-hidden])");f&&(d.push(["SHOWCASE post blocked based on property ["+b+"] -> "+f.ariaLabel]),console.table(d))}}catch(a){}}})})}).observe(document,{childList:!0,subtree:!0})}();
+! facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#!function(){var b=0,d=[];new MutationObserver(function(){document.querySelectorAll("#ssrb_feed_start + div > div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div span > h3 ~ div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div h3~ div[class]:not([style*=\"display: none\"]), #ssrb_feed_start + div h3 ~ div > div[class]:not([style*=\"display: none\"]), div[role=\"main\"] div > h3 ~ div > div[class]:not([style*=\"display: none\"])").forEach(function(e){Object.keys(e).forEach(function(a){if(a.includes("__reactEvents")||a.includes("__reactProps")){a=e[a];try{if(a.children?.props?.category?.includes("SHOWCASE")||a.children?.props?.children?.props?.category?.includes("SHOWCASE")||a.children?.props?.children?.props?.feedEdge?.category?.includes("SHOWCASE")||a.children?.props?.category?.includes("FB_SHORTS")||a.children?.props?.children?.props?.category?.includes("FB_SHORTS")||a.children?.props?.children?.props?.feedEdge?.category?.includes("FB_SHORTS")){b++,e.style="display: none !important;";var f=e.querySelector("a[href][aria-label]:not([aria-hidden])");f&&(d.push(["SHOWCASE post blocked based on property ["+b+"] -> "+f.ariaLabel]),console.table(d))}}catch(a){}}})})}).observe(document,{childList:!0,subtree:!0})}();
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/225477
 ! https://github.com/AdguardTeam/AdguardFilters/issues/225491
@@ -3159,8 +3210,8 @@ animaunt.tv##.icon-bar > .fl-fl
 techsini.com##.onp-sl-overlap-box
 psdfreebies.com#$#.onp-locker-call { display: block!important; }
 rbc.ua##.telegram-link
-hackstore.net,bicfic.com,boxcracked.com,androidride.com,cracksmod.com,creativefabrica.com,downloadmockup.com,f4freesoftware.com,freeappstorepc.com,fullpcsoftz.com,latestcracked.com,megawarez.org,procrackerz.org,profullcrack.com,psdfreebies.com,shehrozpc.com,warezcrack.net#$#.onp-sl-content { display: block !important; }
-hackstore.net,bicfic.com,boxcracked.com,androidride.com,cracksmod.com,creativefabrica.com,downloadmockup.com,f4freesoftware.com,freeappstorepc.com,fullpcsoftz.com,latestcracked.com,megawarez.org,procrackerz.org,profullcrack.com,psdfreebies.com,shehrozpc.com,warezcrack.net#$#.onp-sl-social-locker { display: none !important; }
+hackstore.net,bicfic.com,boxcracked.com,androidride.com,cracksmod.com,creativefabrica.com,downloadmockup.com,f4freesoftware.com,freeappstorepc.com,latestcracked.com,megawarez.org,procrackerz.org,profullcrack.com,psdfreebies.com,shehrozpc.com,warezcrack.net#$#.onp-sl-content { display: block !important; }
+hackstore.net,bicfic.com,boxcracked.com,androidride.com,cracksmod.com,creativefabrica.com,downloadmockup.com,f4freesoftware.com,freeappstorepc.com,latestcracked.com,megawarez.org,procrackerz.org,profullcrack.com,psdfreebies.com,shehrozpc.com,warezcrack.net#$#.onp-sl-social-locker { display: none !important; }
 latestcracked.com#$#.onp-sl-signin-locker { display: none!important; }
 warezcrack.net#$#.onp-sl-content > [data-lock-id^="onpLock"] { display: block!important; }
 !
@@ -3180,6 +3231,10 @@ yasir252.com#%#document.addEventListener('DOMContentLoaded', function(){setTimeo
 ||trimay.ru/?
 !
 !
+dailykos.com##.dk-community-cta
+dailykos.com##.wp-block-column > div.wp-block-group:has(> div.wp-block-buttons > div > a[href^="https://www.dailykos.com/wp-admin/post-new.php"])
+vodafone.co.uk###addline-toast-vx77
+codeberg.org###tou-announcement
 tv100.com##.widget-partnership
 kg.ua##section > p:has(> a[href="https://kg.ua/news/dopomozhit-kremenchuckiy-gazeti-stati-krashche-proydit-opituvannya"])
 ortadogugazetesi.com##.detailside-inner-ad
@@ -3310,7 +3365,6 @@ web.vstat.info##.install
 archive.wikiwix.com##body > img[style^="position:absolute;left:0;top:0"][style*="z-index:1000"]
 nps.org.au##.net-promoter-btn
 delfi.ee#?#.G-container > section:has(> div.G-col > div.G-row > div.social-blocks)
-platinonline.com,sensatsiya.com##a[href^="https://news.google.com/publications/"]
 kp.ua##.news-social > div.news-social__link
 m.fuhuz.com###guideModal
 menunedeli.ru##.save-recipe-blk

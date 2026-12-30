@@ -74,7 +74,6 @@ cdn.braun634.com^$third-party
 @@||card.llsif.moe^$generichide
 @@||robloxaltgen.com^$generichide
 @@||freevipservers.net^$generichide
-@@||allfaucet.xyz^$generichide
 @@||hatauzmani.com^$generichide
 @@||elitetunnel.com^$generichide
 @@||dajya-ranger.com^$generichide
@@ -273,7 +272,6 @@ cdn.braun634.com^$third-party
 @@||famfonts.com^$generichide
 @@||jpopsingles.eu^$generichide
 @@||getpczone.com^$generichide
-@@||myviptuto.com^$generichide
 @@||8tm.net^$generichide
 @@||androidtunado.com.br^$generichide
 @@||gpucheck.com^$generichide
@@ -309,7 +307,6 @@ cdn.braun634.com^$third-party
 @@||raphsonbd.com^$generichide
 @@||unity3diy.blogspot.com^$generichide
 @@||vviruslove.com^$generichide
-@@||shrinkurl.org^$generichide
 @@||yannik.biz^$generichide
 @@||anonymous-links.com^$generichide
 @@||series-streaminghd.com^$generichide
@@ -562,7 +559,6 @@ king-shoot.tv#@##ads_top
 @@||hes-goal.net^$generichide
 @@||irasutoya.blogspot.com^$generichide
 @@||encurtandourl.com^$generichide
-@@||ak.sv^$generichide
 @@||haafedk2.com^$generichide
 @@||k-ba.net^$generichide
 @@||codesnse.com^$generichide
@@ -783,7 +779,6 @@ king-shoot.tv#@##ads_top
 @@||getlec.blogspot.com^$generichide
 @@||grafixfather.com^$generichide
 @@||gtoys.blog.fc2.com^$generichide
-@@||hdbox.ws^$generichide
 @@||i8086.de^$generichide
 @@||itdmusic.com^$generichide
 @@||jagobd.com^$generichide
@@ -910,7 +905,8 @@ king-shoot.tv#@##ads_top
 @@||share-my-location.com^$generichide
 @@||online-mic-test.com^$generichide
 @@||defconlevel.com^$generichide
-@@||cloudssh.us,kissmanga.in^$generichide
+@@||cloudssh.us^$generichide
+@@||kissmanga.in^$generichide
 @@||adshnk.com^$generichide
 @@||adshrink.it^$generichide
 @@||pixelpassion.info^$generichide
@@ -1184,8 +1180,6 @@ lightningmaps.org###wb_mobile
 @@||kuku.lu^$generichide
 ! https://github.com/AdguardTeam/AdguardFilters/issues/95200
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=calculator-online.net
-! https://github.com/AdguardTeam/AdguardFilters/issues/93416
-@@||cryptofans.news^$generichide
 ! rutab.net - adb detection
 @@||rutab.net^$generichide
 ! https://github.com/AdguardTeam/AdguardFilters/issues/92382#issuecomment-906531979
@@ -1429,8 +1423,6 @@ canadapolicereport.ca##.adsbygoogle
 @@||leakite.com^$generichide
 @@||contextual.media.net/dmedianet.js$domain=leakite.com
 @@||cdn.shortpixel.ai/*.leakite.com/wp-content/plugins/ad-inserter/images/ads.png$domain=leakite.com
-! https://github.com/AdguardTeam/AdguardFilters/issues/56572
-@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=myviptuto.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/55724
 @@||hqq.tv/js/adv/ads.js
 @@||hqq.tv/js/adv/fuckadblock.js
@@ -1649,8 +1641,6 @@ yusepjaelani.blogspot.com#@##adcontent
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=basicweb.ru
 ! https://github.com/AdguardTeam/AdguardFilters/issues/44066
 @@||rcsobjects.it/rcs_data-tracking/v*/distro/openx/gazzetta/openx_async.js$domain=gazzetta.it
-! https://github.com/AdguardTeam/AdguardFilters/issues/44070
-t3n.de#@##adsbox
 ! https://github.com/AdguardTeam/AdguardFilters/issues/43640
 @@||pornxxx.tv/ads.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/43231
@@ -2319,6 +2309,7 @@ opensubtitles.org###fcnbox
 @@||cdn.syndication.twimg.com/tweets.json
 !#safari_cb_affinity
 ! fix showjet.ru player on myshows.me
+myshows.me##.adblock
 @@||myshows.me^$generichide
 myshows.me##.adsbygoogle
 @@||showjet.ru/css/ads-custom.css$domain=myshows.me
@@ -2451,8 +2442,6 @@ inequality.org#@#.social-hide
 ! Prevent self-blocking of Adguard for Safari extension
 @@safari-extension://com.adguard.safari-$document
 @@safari-extension://com.adguard.safaridev-$document
-! https://github.com/AdguardTeam/AdguardFilters/issues/3460
-@@||motherlessmedia.com^$domain=motherless.xxx
 ! Fixing Depositfiles
 @@://dfiles.ru^$domain=dfiles.ru,~third-party
 @@://dfiles.eu^$domain=dfiles.eu,~third-party
