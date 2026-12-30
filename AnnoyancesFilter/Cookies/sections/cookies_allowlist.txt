@@ -13,6 +13,250 @@
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249184
+growfood.pro#@#.cookie-banner:not(body):not(html)
+! https://github.com/AdguardTeam/AdguardFilters/issues/249388
+! Embedded socials not working
+@@||consent.cookiebot.com/uc.js$domain=nius.de
+! https://github.com/AdguardTeam/AdguardFilters/issues/249468
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=philips.de
+@@||cdn.cookielaw.org/consent/*.json$domain=philips.de
+philips.de#@##onetrust-consent-sdk
+! https://github.com/AdguardTeam/AdguardFilters/issues/249367
+@@||organspende-info.de/_assets/*/Css/cookiebanner.css
+! https://github.com/AdguardTeam/AdguardFilters/issues/249424
+@@||cdn.cookielaw.org/consent/*/OtAutoBlock.js$domain=playstation.com
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=playstation.com
+@@||cdn.cookielaw.org/consent/*.json$domain=playstation.com
+! https://github.com/uBlockOrigin/uAssets/issues/35494
+exellent.be#@##cookie-popup
+! https://github.com/AdguardTeam/AdguardFilters/issues/249286
+skatteetaten.no#@#.cookie-container
+skatteetaten.no#@$##react-cookiebanner { display: none !important; }
+skatteetaten.no#@$#body.cookie-open { overflow: auto !important; }
+! https://github.com/AdguardTeam/AdguardFilters/issues/248996
+clubpuer.com.ua#@##cookies-modal
+! https://github.com/AdguardTeam/AdguardFilters/issues/248917
+attakus.art#@##cmplz-cookiebanner-container
+! https://github.com/AdguardTeam/AdguardFilters/issues/248458
+@@||accounts.lidl.com/themes/omnichannelregistration/assets/cookie-banner-$domain=accounts.lidl.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/248437
+ditur.fr#@##cookie-popup
+! https://github.com/AdguardTeam/AdguardFilters/issues/248633
+boardriders.com#@##cookie-popup
+! https://github.com/AdguardTeam/AdguardFilters/issues/248629
+@@||cdn.warclicks.com/prod/assets/scripts/cookie-js/js-cookie-master/src/js.cookie.js$domain=warclicks.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/248549
+@@||ms-aktuell.de/wp-content/*/borlabs-cookie
+ms-aktuell.de#@##BorlabsCookieBox
+! https://github.com/AdguardTeam/AdguardFilters/issues/248320
+@@||sdk.privacy-center.org^$domain=backpacker.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/247936
+! https://github.com/AdguardTeam/AdguardFilters/issues/246196
+prepmymeal.com,prepmymeal.nl,prepmymeal.fr#@##shopify-pc__banner#shopify-pc__banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/194777
+@@||sdk.privacy-center.org^$domain=tportal.hr
+! https://github.com/AdguardTeam/AdguardFilters/issues/248097
+shop.latexfauna.com#@##cookies-modal
+! https://github.com/AdguardTeam/AdguardFilters/issues/248189
+! https://github.com/AdguardTeam/AdguardFilters/issues/248193
+! https://github.com/AdguardTeam/AdguardFilters/issues/248190
+! https://github.com/AdguardTeam/AdguardFilters/issues/248192
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=player.antyradio.pl|player.meloradio.pl|player.chillizet.pl|player.radiozet.pl
+@@||cdn.cookielaw.org/consent/*.json$domain=player.antyradio.pl|player.meloradio.pl|player.chillizet.pl|player.radiozet.pl
+player.radiozet.pl,player.chillizet.pl,player.meloradio.pl,player.antyradio.pl#@##onetrust-consent-sdk
+! https://github.com/AdguardTeam/AdguardFilters/issues/247833
+matcopy.hu#@#.cookie-consent-banner
+matcopy.hu#@##cookie-consent-banner
+! yello-card.com
+@@||yello-card.com/assets/CookieConsent-*.js$domain=yello-card.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/216554
+@@||cdn.cookielaw.org^$domain=variety.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/247933
+j-taxrefund.com#@#.cookie-consent-content
+j-taxrefund.com#@##cookieNotice
+! https://github.com/AdguardTeam/AdguardFilters/issues/247899
+flaschenland.de#@#.cookie-permission-container
+! https://github.com/AdguardTeam/AdguardFilters/issues/247591
+! youtube video not display
+@@||web.cmp.usercentrics.eu/ui/*.js^$domain=justetf.com
+@@||api.service.cmp.usercentrics.eu^$xmlhttprequest,domain=justetf.com
+! nn.de broken videos on main page
+@@||b.delivery.consentmanager.net/delivery/$domain=nn.de
+! https://github.com/AdguardTeam/AdguardFilters/issues/247240
+telekom-security.com#@##cookie-container
+telekom-security.com#@#.cookie-content
+! https://github.com/AdguardTeam/AdguardFilters/issues/247438
+@@||picpay.com/scripts/cookie-consent.js$domain=picpay.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/247400
+liderlamp.pl#@#.cookie-setting
+liderlamp.pl#@#.cookie-content
+liderlamp.pl#@#.cookie-container
+! https://github.com/AdguardTeam/AdguardFilters/issues/247159
+worldsoccertalk.com#@##onetrust-consent-sdk
+@@||cdn.cookielaw.org/consent/*.json$domain=worldsoccertalk.com
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=worldsoccertalk.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/247151
+! video player error
+@@||clickiocmp.com/t/consent_*.js^$domain=unionesarda.it
+! https://github.com/AdguardTeam/AdguardFilters/issues/247312
+briefing.com#@##CookiePolicy
+! flugladen.de - broken search (via idealo.de)
+@@||aw-s-assets.travix.com/ares/*/_next/static/chunks/cookie-banner-container
+! jobs.check24.de - page broken
+@@||jobs.check24.de/static/dist/css/cookie_consent
+! https://github.com/AdguardTeam/AdguardFilters/issues/246670
+@@||wefashion.com/on/demandware.static/*/js/cookieBanner.js$domain=wefashion.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/246446
+||befrank.nl^$referrerpolicy=origin
+@@||consent.cookiebot.eu/uc.js$domain=befrank.nl
+! https://github.com/AdguardTeam/AdguardFilters/issues/246386
+@@||websight.co.il/wp-content/themes/company-theme/assets/js/modules/cookieBanner.js$domain=websight.co.il
+! https://github.com/AdguardTeam/AdguardFilters/issues/246360
+netz-noe.at#@#.cc-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/246361
+cruiseit.co.il#@#.cc-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/246319
+pwt.wroc.pl#@##cookieModal
+! https://github.com/AdguardTeam/AdguardFilters/issues/246304
+alpsgo.it#@#.cc-window[aria-label="cookieconsent"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/245926
+meteomatics.com#@##cookie-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/245963
+wirkaufendeinentesla.com#@#.cli-popupbar-overlay
+wirkaufendeinentesla.com#@##cliSettingsPopup
+wirkaufendeinentesla.com#@##cookie-law-info-bar
+! https://github.com/AdguardTeam/AdguardFilters/issues/246026
+otak.com.ua#@##cookies-modal
+! https://github.com/AdguardTeam/AdguardFilters/issues/245132
+chimera.com.pl#@##cookies-modal
+chimera.com.pl#@#.cookies-modal
+! natgeotv.com - player not working
+@@||cdn.cookielaw.org/consent/$domain=natgeotv.com
+@@||geolocation.onetrust.com/cookieconsentpub/$domain=natgeotv.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/245781
+@@||cdn.cookielaw.org/consent/*.json$domain=mtvuutiset.fi
+@@||cdn.cookielaw.org/consent/tcf.stub.js$domain=mtvuutiset.fi
+@@||geolocation.onetrust.com/cookieconsentpub/$domain=mtvuutiset.fi
+mtvuutiset.fi#@##onetrust-consent-sdk
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=mtvuutiset.fi
+! https://github.com/AdguardTeam/AdguardFilters/issues/245754
+@@||carleasepolska.pl/assets/base/assets/controllers/shared/cookie_consent_
+! https://github.com/AdguardTeam/AdguardFilters/issues/245705
+@@||consent.cookiebot.com/uc.js$domain=thuisarts.nl
+! https://github.com/AdguardTeam/AdguardFilters/issues/245623
+@@||onecdn.io/*/cookie-banner.$script,stylesheet
+! https://github.com/AdguardTeam/AdguardFilters/issues/245405
+globalcitizensolutions.com#@##moove_gdpr_cookie_info_bar
+! https://github.com/AdguardTeam/AdguardFilters/issues/245579
+@@||privacy-center.org^$domain=kleber.*|kleber-tyres.com|kleber-reifen.de
+! https://github.com/AdguardTeam/AdguardFilters/issues/245587
+bilety.lechpoznan.pl#@##cookie-dialog
+bilety.lechpoznan.pl#@#.cookie-content
+! https://github.com/AdguardTeam/AdguardFilters/issues/245567
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=magentasport.de
+@@||cdn.cookielaw.org/consent/*.json$domain=magentasport.de
+magentasport.de#@##onetrust-consent-sdk
+! https://github.com/AdguardTeam/AdguardFilters/issues/245526
+oknrw.de#@##cmplz-cookiebanner-container
+! https://github.com/AdguardTeam/AdguardFilters/issues/245469
+benq.com#@#.cookie-bar:not(body)
+! https://github.com/AdguardTeam/AdguardFilters/issues/245462
+@@||mobile-data.onetrust.io^$app=com.espn.fantasy.lm.football
+! https://github.com/AdguardTeam/AdguardFilters/issues/245446
+@@||cdn.cookielaw.org/consent/*.json$domain=blick.ch
+! https://github.com/AdguardTeam/AdguardFilters/issues/245143
+sense7.eu#@##cmplz-cookiebanner-container
+! https://github.com/AdguardTeam/AdguardFilters/issues/244308
+fcinter.pl#@#.cookie-consent-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/244956
+@@||hs-scripts.com^$script,domain=almalaurea.it
+almalaurea.it#@#.eu-cookie-compliance-banner:not(body):not(html)
+! https://github.com/AdguardTeam/AdguardFilters/issues/244941
+quotidianomolise.com#@##cookies-policy
+! https://github.com/uBlockOrigin/uAssets/issues/34951
+@@||cdn.fps.ms/assets/cookieConsent-$domain=panel.fps.ms
+! https://github.com/AdguardTeam/AdguardFilters/issues/244678
+@@||cdn.cookielaw.org/consent/$domain=vodafone.co.uk
+! https://github.com/AdguardTeam/AdguardFilters/issues/244775
+dkms.org.uk,dkms.de#@#.cookie-banner:not(body):not(html)
+! https://github.com/AdguardTeam/AdguardFilters/issues/244509
+nbcb.sk#@##cookie-notice
+! https://github.com/AdguardTeam/AdguardFilters/issues/244350
+@@||consent.cookiebot.*/uc.js$domain=hairexpress-friseur.de|cosmohairshop.de|essanelle-friseur.de|klier.de|styleboxx-klier.de|supercut-friseur.de
+! https://github.com/AdguardTeam/AdguardFilters/issues/243914
+@@||consent.cookiebot.com/uc.js$domain=itsnicethat.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/244182
+valtiolle.fi#@##cookie-dialog
+! https://github.com/AdguardTeam/AdguardFilters/issues/243894
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=nove.tv
+@@||cdn.cookielaw.org/consent/*.json$domain=nove.tv
+nove.tv#@##onetrust-consent-sdk
+! https://github.com/AdguardTeam/AdguardFilters/issues/243830
+rtvi.com#@#.cookie-banner:not(body):not(html)
+! https://github.com/AdguardTeam/AdguardFilters/issues/243783
+@@||cdn.cookielaw.org/consent/*.json$domain=fnac.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/243916
+@@||cdn.cookielaw.org/consent/*/OtAutoBlock.js$domain=blog.playstation.com
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=blog.playstation.com
+@@||cdn.cookielaw.org/consent/*.json$domain=blog.playstation.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/243993
+@@||web.cmp.usercentrics.eu/ui/*.js$domain=rsi.ch
+@@||api.service.cmp.usercentrics.eu^$domain=rsi.ch
+! https://github.com/uBlockOrigin/uAssets/issues/34788
+@@||cdn.zaiko.io/public/build/inertia/assets/CookieConsent-$domain=zaiko.io
+! https://github.com/AdguardTeam/AdguardFilters/issues/243747
+@@||paracord*/_nuxt/CookieNotice.$~third-party
+! https://github.com/AdguardTeam/AdguardFilters/issues/243679
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=vulture.com
+@@||cdn.cookielaw.org/consent/*.json$domain=vulture.com
+vulture.com#@##onetrust-consent-sdk
+! https://github.com/AdguardTeam/AdguardFilters/issues/243363
+@@||olymp42.hse.ru/milljs/jssupport/gdpr.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/243532
+rewards.vredestein.com#@##cookieModal
+! https://github.com/AdguardTeam/AdguardFilters/issues/243333
+isratrip.net#%#//scriptlet('set-constant', 'IsraTripConsent', 'emptyObj')
+isratrip.net#%#//scriptlet('set-constant', 'IsraTripConsent.whenAllowed', 'noopFunc')
+!+ PLATFORM(ios, ext_safari, ext_android_cb)
+@@||isratrip.net/cookie-consent.js$domain=isratrip.net
+! https://github.com/AdguardTeam/AdguardFilters/issues/243505
+world4you.com#@#.cookie-popup-overlay
+world4you.com#@#.cc-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/243305
+@@||zvaigzne.lv/static/*/frontend/
+! https://github.com/AdguardTeam/AdguardFilters/issues/243470
+@@||stright.bizris.com/*/cookie_consent_$domain=power.mhi.com
+! https://github.com/uBlockOrigin/uAssets/issues/34704
+ewoncloud.com#@##cookie-banner-container
+! https://github.com/AdguardTeam/AdguardFilters/issues/243150
+tusk.ua#@##cookies-modal
+! https://github.com/AdguardTeam/AdguardFilters/issues/242887
+@@||cdn.cookielaw.org/consent/*/otSDKStub.js$domain=stacktv.ca
+! https://github.com/AdguardTeam/AdguardFilters/issues/242488
+@@||delivery.consentmanager.net/delivery/cmp.php$domain=hasepost.de
+! https://github.com/AdguardTeam/AdguardFilters/issues/242520
+socios.com#@##cmplz-cookiebanner-container
+! https://github.com/AdguardTeam/AdguardFilters/issues/242265
+zaglebie.com,legia.com,rakow.com,kswieczysta.com,slaskwroclaw.pl,cracovia.pl,wisla-plock.pl,jagiellonia.pl#@##cookie-dialog
+! https://github.com/AdguardTeam/AdguardFilters/issues/242267
+sklep.pogonszczecin.pl#@##cookies-modal
+! https://github.com/AdguardTeam/AdguardFilters/issues/242086
+@@||cdn.cookielaw.org/consent/*.json$domain=bergfreunde.de|berg-freunde.at|berg-freunde.ch|bergfreunde.nl|bergfreunde.be|bergfreunde.it|bergfreunde.es|bergfreunde.eu|bergfreunde.dk|bergfreunde.se|bergfreunde.no|bergfreunde.fi|alpinetrek.co.uk|alpiniste.fr|campz.ie
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=bergfreunde.de|berg-freunde.at|berg-freunde.ch|bergfreunde.nl|bergfreunde.be|bergfreunde.it|bergfreunde.es|bergfreunde.eu|bergfreunde.dk|bergfreunde.se|bergfreunde.no|bergfreunde.fi|alpinetrek.co.uk|alpiniste.fr|campz.ie
+bergfreunde.de,berg-freunde.at,berg-freunde.ch,bergfreunde.nl,bergfreunde.be,bergfreunde.it,bergfreunde.es,bergfreunde.eu,bergfreunde.dk,bergfreunde.se,bergfreunde.no,bergfreunde.fi,alpinetrek.co.uk,alpiniste.fr,campz.ie#@##onetrust-consent-sdk
+! https://github.com/AdguardTeam/AdguardFilters/issues/242060
+torpartynice.pl#@##cookie-law-info-bar
+torpartynice.pl#@##cliSettingsPopup
+! https://github.com/AdguardTeam/AdguardFilters/issues/241723
+@@||delivery.consentmanager.net/delivery/cmp.php$domain=hansaplast.de
+! https://github.com/AdguardTeam/AdguardFilters/issues/241765
+@@||consent.cookiebot.com/uc.js$domain=japan.go.jp
+@@||consentcdn.cookiebot.com^$domain=japan.go.jp
+! https://github.com/AdguardTeam/AdguardFilters/issues/241746
+@@/css/cookie-consent.css$stylesheet,~third-party,domain=fishbase.ca|fishbase.de|fishbase.mnhn.fr|fishbase.net.br|fishbase.org|fishbase.org.au|fishbase.se|sealifebase.org
+! https://github.com/AdguardTeam/AdguardFilters/issues/241750
+cloud.community.metrolinx.com#@#.consent-container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241089
 @@||cdn.privacy-mgmt.com/wrapperMessagingWithoutDetection.js$domain=sport1.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241342
@@ -361,8 +605,6 @@ ckpodgorza.pl#@#.js-cookies
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=nowtv.com.tr
 @@||cdn.cookielaw.org/consent/*.json$domain=nowtv.com.tr
 nowtv.com.tr#@##onetrust-consent-sdk
-! https://github.com/AdguardTeam/AdguardFilters/issues/226324
-@@||onecdn.io/b/client/*/cookie-banner.$domain=paulpadel.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/226277
 recruit.prometech.co.jp#@##cookie-accept
 ! https://github.com/AdguardTeam/AdguardFilters/issues/226247
@@ -512,11 +754,6 @@ ecofamily.hu#@#body:not(.scroll-lock) .cookie-alert
 loadoutbuilder.gg#@#.cookie-content
 ! https://github.com/AdguardTeam/AdguardFilters/issues/219898
 @@||bitrefill.com/assets/CookieConsent-$script
-! https://github.com/AdguardTeam/AdguardFilters/issues/234015
-! https://github.com/AdguardTeam/AdguardFilters/issues/226418
-! https://github.com/AdguardTeam/AdguardFilters/issues/224690
-! https://github.com/AdguardTeam/AdguardFilters/issues/220837
-@@||onecdn.io/b/client/*/cookie-banner.$domain=myoreflextherapie-heidelberg.de|krmr.it|cleverfit.fitness-konzepte.de|soldaten-kompass.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/220012
 mijn.host#@#.cky-consent-bar
 @@||cdn-cookieyes.com/client_data/*.js$domain=mijn.host
@@ -681,6 +918,7 @@ lessentiel.lu#@##onetrust-consent-sdk
 ! https://github.com/uBlockOrigin/uAssets/issues/30347
 @@||cdn.cookielaw.org/consent/*.json$domain=safeway.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/215157
+!+ NOT_OPTIMIZED
 @@||marunouchi.com/_nuxt/CookieBanner.
 ! https://x.com/scn21/status/1975568803984728530
 @@||xfolio.jp/lu_assets/cookie-popup.$~third-party
@@ -759,12 +997,15 @@ baur.eu#@#.cookie-consent-content
 @@||mobile-data.onetrust.io^$app=com.uniqlo.ja.catalogue
 ! https://github.com/AdguardTeam/AdguardFilters/issues/212989
 @@||cdn.cookielaw.org/consent/$domain=ryobitools.eu
+! https://github.com/AdguardTeam/AdguardFilters/issues/247314
 ! https://github.com/AdguardTeam/AdguardFilters/issues/212977
-@@||web.cmp.usercentrics.eu/tcf/stub.js$domain=sporteurope.tv
 @@||web.cmp.usercentrics.eu/ui/$domain=sporteurope.tv,script
 @@||api.service.cmp.usercentrics.eu/latest/core/$domain=sporteurope.tv
-@@||web.cmp.usercentrics.eu/cdcs/v/*/index.html$domain=sporteurope.tv
 @@||api.service.cmp.usercentrics.eu/latest/1/cmp/$domain=sporteurope.tv
+!+ NOT_OPTIMIZED
+@@||web.cmp.usercentrics.eu/tcf/stub.js$domain=sporteurope.tv
+!+ NOT_OPTIMIZED
+@@||web.cmp.usercentrics.eu/cdcs/v/*/index.html$domain=sporteurope.tv
 ! https://github.com/easylist/easylist/pull/22329
 gpiaaf.gov.pt#@#.CookieBanner:not(body):not(html)
 gpiaaf.gov.pt#@##cookie-banner
@@ -940,8 +1181,6 @@ plus.nl#@#.cookies-popup:not(#style_important)
 @@||consent.cmp.oath.com/version/*/cmp.js$domain=de.nachrichten.yahoo.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/205459
 entuk.org#@##cookieModal
-! https://github.com/AdguardTeam/AdguardFilters/issues/205039
-@@||cmp.inmobi.com^$domain=vide-greniers.org
 ! https://github.com/AdguardTeam/AdguardFilters/issues/205280
 flipsnack.com#@##cookieNotification
 ! https://github.com/AdguardTeam/AdguardFilters/issues/205197
@@ -1363,8 +1602,6 @@ liveabout.com#@##onetrust-consent-sdk
 ! https://github.com/AdguardTeam/AdguardFilters/issues/190355
 lasexta.com#@##didomi-notice
 @@||sdk.privacy-center.org^$domain=lasexta.com
-! rlptoday.de - broken embeds
-@@||delivery.consentmanager.net/delivery/cmp.php$domain=rlptoday.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/189748
 legalteam.hu#@##cookieModal
 ! order.apexhotels.co.uk - broken page
@@ -1970,8 +2207,9 @@ ubiklibri.it#@#.cookie-overlay:not(html):not(body)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/173332
 @@||cdn-cookieyes.com^$domain=money.it
 money.it#@#.cky-consent-container
+! Iconic Media Group
 ! fix login button
-@@||cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js$domain=northantstelegraph.co.uk|newsletter.co.uk|portsmouth.co.uk
+@@||cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js$domain=colerainenow.co.uk|ballymenanow.co.uk|lurgannow.co.uk|nationalworld.com|3addedminutes.com|anguscountyworld.co.uk|antrimguardian.co.uk|ballycastlechronicle.co.uk|ballymenaguardian.co.uk|ballymoneychronicle.co.uk|banburyguardian.co.uk|bedfordtoday.co.uk|biggleswadetoday.co.uk|birminghamworld.uk|blackpoolgazette.co.uk|bristolworld.com|bucksherald.co.uk|burnleyexpress.net|buxtonadvertiser.co.uk|carlowlive.ie|chad.co.uk|clarelive.ie|colerainechronicle.co.uk|corklive.ie|daventryexpress.co.uk|derbyshiretimes.co.uk|derbyworld.co.uk|derryjournal.com|derrynow.com|dewsburyreporter.co.uk|doncasterfreepress.co.uk|donegallive.ie|dundalkdemocrat.ie|edinburghnews.scotsman.com|eirebheo.ie|exetertoday.co.uk|expressandstar.com|falkirkherald.co.uk|farminglife.com|fifetoday.co.uk|glasgowworld.com|halifaxcourier.co.uk|harboroughmail.co.uk|harrogateadvertiser.co.uk|hartlepoolmail.co.uk|hemeltoday.co.uk|hucknalldispatch.co.uk|inishlive.ie|ireland-live.ie|kildarenow.com|kilkennypeople.ie|lancasterguardian.co.uk|leightonbuzzardonline.co.uk|leinsterexpress.ie|leinsterleader.ie|leitrimobserver.ie|lep.co.uk|letterkennylive.ie|limerickleader.ie|lincolnshireworld.com|liverpoolworld.uk|londonworld.com|longfordleader.ie|lutontoday.co.uk|manchesterworld.uk|mayonews.ie|meltontimes.co.uk|miltonkeynes.co.uk|nenaghlive.ie|newcastleworld.com|newrydemocrat.com|newryreporter.com|newsletter.co.uk|northamptonchron.co.uk|northantstelegraph.co.uk|northdevongazette.co.uk|northernconstitution.co.uk|northernirelandworld.com|northumberlandgazette.co.uk|nottinghamworld.com|offalyexpress.ie|osuskinner.com|outlooknews.co.uk|peterboroughtoday.co.uk|portsmouth.co.uk|punchestownlive.ie|rotherhamadvertiser.co.uk|scotsman.com|seriousaboutrl.com|shieldsgazette.com|shropshirestar.com|stornowaygazette.co.uk|strabaneweekly.co.uk|sunderlandecho.com|surreyworld.co.uk|sussexexpress.co.uk|themoorlander.co.uk|thescarboroughnews.co.uk|thesouthernreporter.co.uk|thestar.co.uk|tipperarylive.ie|torbayweekly.co.uk|totallysnookered.com|tyronecon.co.uk|tyronecourier.co.uk|ulstergazette.co.uk|wakefieldexpress.co.uk|warwickshireworld.com|waterfordlive.ie|wigantoday.net|worksopguardian.co.uk|yorkshireeveningpost.co.uk|yorkshirepost.co.uk|yourlurgan.com
 ! fix cookie popup
 @@||tweakers.net/*/styles/components/cookiebar/cookie_bar.
 ! platform.twitter.com/widgets/tweet_button.html
@@ -2647,9 +2885,6 @@ goteborg2023.com#@#.cookie-popup:not(body):not(html)
 @@||consent-api.service.consent.usercentrics.eu/consent/uw/1$domain=video.prosieben.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/152035
 @@||consent.cookiebot.com/uc.js$domain=adjust.com
-! https://github.com/AdguardTeam/AdguardFilters/issues/152186
-mtvuutiset.fi#@##onetrust-consent-sdk
-@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=mtvuutiset.fi
 ! https://github.com/AdguardTeam/AdguardFilters/issues/151995
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=tripadvisor.*
 ! https://github.com/AdguardTeam/AdguardFilters/issues/151951
@@ -3029,8 +3264,6 @@ frag-machiavelli.de#@##cookie-law-info-bar
 @@||ansa.it/sito/js/cookie_wall.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/136428
 bricklink.com#@#.cookie-notice:not(body):not(html)
-! https://github.com/AdguardTeam/AdguardFilters/issues/136371
-@@||cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js$domain=miltonkeynes.co.uk
 ! https://github.com/uBlockOrigin/uAssets/issues/15883
 coolpc.tw#@##mycookie
 ! https://github.com/AdguardTeam/AdguardFilters/issues/136230
@@ -4374,6 +4607,7 @@ smythstoys.com#@#.cookiePolicy:not(body):not(html)
 @@||cookiebot.com^$domain=statisticshowto.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/77573
 teb.pl#@##cookieModal
+! https://github.com/AdguardTeam/AdguardFilters/issues/243292
 ! https://github.com/AdguardTeam/AdguardFilters/issues/107066
 ! https://github.com/AdguardTeam/AdguardFilters/issues/79133
 ! incorrect blocking (video player doesn't work)
@@ -4381,6 +4615,7 @@ teb.pl#@##cookieModal
 @@||sdk.privacy-center.org/ui-gdpr-*.js$domain=naszemiasto.pl|dziennikbaltycki.pl|dzienniklodzki.pl|dziennikpolski24.pl|echodnia.eu|expressbydgoski.pl|expressilustrowany.pl|gazetakrakowska.pl|gazetalubuska.pl|gazetawroclawska.pl|gk24.pl|gloswielkopolski.pl|gol24.pl|gp24.pl|gra.pl|gs24.pl|kurierlubelski.pl|motofakty.pl|nowiny24.pl|nowosci.com.pl|nto.pl|polskatimes.pl|pomorska.pl|poranny.pl|sportowy24.pl|strefaagro.pl|strefabiznesu.pl|stronakobiet.pl|telemagazyn.pl|to.com.pl|wspolczesna.pl|stronazdrowia.pl|strefaedukacji.pl|stronapodrozy.pl|stronakuchni.pl|gra.pl|e-ogrodek.pl|shownews.pl|strefaobrony.pl|e-budownictwo.pl
 @@||sdk.privacy-center.org/*/loader.js$domain=naszemiasto.pl|dziennikbaltycki.pl|dzienniklodzki.pl|dziennikpolski24.pl|echodnia.eu|expressbydgoski.pl|expressilustrowany.pl|gazetakrakowska.pl|gazetalubuska.pl|gazetawroclawska.pl|gk24.pl|gloswielkopolski.pl|gol24.pl|gp24.pl|gra.pl|gs24.pl|kurierlubelski.pl|motofakty.pl|nowiny24.pl|nowosci.com.pl|nto.pl|polskatimes.pl|pomorska.pl|poranny.pl|sportowy24.pl|strefaagro.pl|strefabiznesu.pl|stronakobiet.pl|telemagazyn.pl|to.com.pl|wspolczesna.pl|stronazdrowia.pl|strefaedukacji.pl|stronapodrozy.pl|stronakuchni.pl|gra.pl|e-ogrodek.pl|shownews.pl|strefaobrony.pl|e-budownictwo.pl
 @@||sdk.privacy-center.org/sdk.*.js$domain=naszemiasto.pl|dziennikbaltycki.pl|dzienniklodzki.pl|dziennikpolski24.pl|echodnia.eu|expressbydgoski.pl|expressilustrowany.pl|gazetakrakowska.pl|gazetalubuska.pl|gazetawroclawska.pl|gk24.pl|gloswielkopolski.pl|gol24.pl|gp24.pl|gra.pl|gs24.pl|kurierlubelski.pl|motofakty.pl|nowiny24.pl|nowosci.com.pl|nto.pl|polskatimes.pl|pomorska.pl|poranny.pl|sportowy24.pl|strefaagro.pl|strefabiznesu.pl|stronakobiet.pl|telemagazyn.pl|to.com.pl|wspolczesna.pl|stronazdrowia.pl|strefaedukacji.pl|stronapodrozy.pl|stronakuchni.pl|gra.pl|e-ogrodek.pl|shownews.pl|strefaobrony.pl|e-budownictwo.pl
+@@||sdk.privacy-center.org/sdk/*.js$domain=naszemiasto.pl|dziennikbaltycki.pl|dzienniklodzki.pl|dziennikpolski24.pl|echodnia.eu|expressbydgoski.pl|expressilustrowany.pl|gazetakrakowska.pl|gazetalubuska.pl|gazetawroclawska.pl|gk24.pl|gloswielkopolski.pl|gol24.pl|gp24.pl|gra.pl|gs24.pl|kurierlubelski.pl|motofakty.pl|nowiny24.pl|nowosci.com.pl|nto.pl|polskatimes.pl|pomorska.pl|poranny.pl|sportowy24.pl|strefaagro.pl|strefabiznesu.pl|stronakobiet.pl|telemagazyn.pl|to.com.pl|wspolczesna.pl|stronazdrowia.pl|strefaedukacji.pl|stronapodrozy.pl|stronakuchni.pl|gra.pl|e-ogrodek.pl|shownews.pl|strefaobrony.pl|e-budownictwo.pl
 ! https://github.com/AdguardTeam/AdguardFilters/issues/77064
 @@||quantcast.mgr.consensu.org^$domain=standard.co.uk
 ! https://github.com/AdguardTeam/AdguardFilters/issues/76579
@@ -4598,7 +4833,7 @@ flex-tools.com#@#.js-cookie-bar
 ! https://github.com/AdguardTeam/AdguardFilters/issues/68064
 @@||imperialtechforesight.com/wp-content/plugins/creare-eu-cookie-law-banner/js/eu-cookie-law.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/67999
- @@||cdn.privacy-mgmt.com/wrapperMessagingWithoutDetection.js$domain=computerbild.de
+@@||cdn.privacy-mgmt.com/wrapperMessagingWithoutDetection.js$domain=computerbild.de
 ! https://www.gmx.com/consentpage
 @@||cdn.cookielaw.org^$domain=gmx.com
 gmx.com#@##onetrust-consent-sdk
@@ -4892,8 +5127,9 @@ metabomb.net,eurogamer.it,eurogamer.net,eurogamer.pl,eurogamer.pt,rtlnieuws.nl#@
 ! https://github.com/AdguardTeam/AdguardFilters/issues/57136
 ! https://github.com/AdguardTeam/AdguardFilters/issues/56214#issuecomment-636479432
 @@||iubenda.mgr.consensu.org/bridge/*$domain=video.repubblica.it
+! https://github.com/AdguardTeam/AdguardFilters/issues/245021
 ! https://github.com/AdguardTeam/AdguardFilters/issues/55938
-sites.fastspring.com#@#.gdpr-container
+sites.fastspring.com#@#.gdpr-container:not(#style_important)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/56132
 @@||cookieq.com/YouTube/embed/$domain=lipton.com
 ! ladbible.com - fixing video player
