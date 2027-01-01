@@ -6,6 +6,28 @@
 ! Bad:  ||monerominer.rocks^$third-party (should be in adservers.txt)
 !
 !
+! stuff.co.nz
+||stuff.co.nz^$cookie=deviceuuid
+! theedgesingapore.com
+||theedgesingapore.com^$cookie=frontend_id
+||theedgesingapore.com^$cookie=fb_event_id
+! dennikn.sk
+||dennikn.sk^$cookie=browser_id
+! ggmax.com.br
+||ggmax.com.br^$cookie=gg-ads-session
+||ggmax.com.br^$cookie=device
+! ixbt.com
+||ixbt.com^$cookie=__eventn_id
+! rtvi.com
+||rtvi.com^$cookie=install_id
+! v-1.co.il
+||v-1.co.il^$cookie=visit_id
+! yanolja.com
+||yanolja.com^$cookie=nol_device_id
+! OpenAI
+$cookie=__oailb,domain=chatgpt.com|openai.com
+! oita-press.co.jp
+||oita-press.co.jp^$cookie=guid
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241391
 ||nikkei.com^$cookie=atlasId
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241302
@@ -31,9 +53,10 @@
 $cookie=tipssid,domain=krosno112.pl|zawszepomorze.pl|raportwarszawski.pl|nowinypolnocne.pl|cozadzien.pl|telewizjagorzow.pl|krosno112.pl|tvswietokrzyska.pl|przegladpiaseczynski.pl
 ! hna.de
 ||hna.de^$cookie=cua_uuid
+! https://github.com/AdguardTeam/AdguardFilters/issues/242666
 ! https://github.com/AdguardTeam/AdguardFilters/issues/239398
 ! https://github.com/AdguardTeam/AdguardFilters/issues/237741
-*$cookie=/^__ddg/,domain=premierzal.ru|gipfel.ru
+*$cookie=/^__ddg/,domain=premierzal.ru|gipfel.ru|karofilm.ru
 ! itmedia.co.jp
 ||itmedia.co.jp^$cookie=s_vid
 ||itmedia.co.jp^$cookie=s_ubid
@@ -58,8 +81,6 @@ mcp.directory#%#//scriptlet('remove-cookie', 'dotcom_user')
 ||rtl.hr^$cookie=device-id
 ! ahaber.com.tr
 ||ahaber.com.tr^$cookie=VideoSessionId
-! detector404.ru
-||detector404.$cookie=tag
 ! mexc.com
 ||mexc.com^$cookie=sensorsdata2015jssdkcross
 ||mexc.com^$cookie=sajssdk_2015_cross_new_user
@@ -126,6 +147,8 @@ mcp.directory#%#//scriptlet('remove-cookie', 'dotcom_user')
 ||amazon.com^$cookie=aws-target-session-id
 ||amazon.com^$cookie=aws-target-visitor-id
 ||amazon.com^$cookie=aws-vid
+! amazon.*
+||amazon.*^$cookie=csm-hit
 ! yellowpages.com
 ||yellowpages.com^$cookie=vrid
 ! spooncast.net
