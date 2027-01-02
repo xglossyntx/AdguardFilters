@@ -10,6 +10,24 @@
 ! ATTENTION: The rules in this section must be accompanied by a link of an issue, where the problem will be fixed
 ! or with clear description what to do next
 !
+! unbreak video at https://www.newstak.in/uttarakhand/video/elephant-attack-bullet-rider-jolly-grant-dehradun-3560637-2026-11-12
+newstak.in#%#//scriptlet('prevent-element-src-loading', 'script', 'scorecardresearch.com')
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||scorecardresearch.com/plugins/streaming-jwplayer/$domain=newstak.in
+! unbreak LIVE channel at asianetnews.com
+dashboard.videograph.ai#%#//scriptlet('google-ima3')
+dashboard.videograph.ai#%#//scriptlet('prevent-element-src-loading', 'script', 'imasdk.googleapis.com/js/sdkloader/ima3.js')
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=dashboard.videograph.ai
+! https://github.com/easylist/easylist/issues/26042
+||error-report.com^$badfilter
+! https://github.com/AdguardTeam/AdguardFilters/issues/241920
+! aglint-disable-next-line
+@@||bet365.com.au^$extension='AdGuard Popup Blocker'
+! https://github.com/AdguardTeam/AdguardFilters/issues/241740
+! TODO: Will remove when EasyList removes
+wolt.com#@#div:has(> div > div > div > div > div > div > p:has-text(Sponsored))
+wolt.com#@#div:has(> div > div > div > div > div > p:has-text(Sponsored))
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240366
 ! aglint-disable-next-line
 @@||bharat-connect.com^$extension='AdGuard Popup Blocker'
@@ -23,10 +41,6 @@
 ! TODO: remove it after the issue above has been fixed
 ! aglint-disable-next-line
 @@||bet365.com^$extension='AdGuard Popup Blocker'|'AdGuard Popup Blocker (Beta)'
-! plazajapan.com is broken by obsolete ABP Japanese filter with CB for Samsung Internet
-! TODO: remove when the version of this filter will be higher than 1.x.x.x
-!+ PLATFORM(ext_android_cb)
-@@||bigcommerce.com^$domain=plazajapan.com
 ! Non ad site is blocked
 ! Reported to EasyList
 ||bmtmicro.com^$popup,badfilter
@@ -165,6 +179,70 @@ $popup,third-party,domain=dood.ws,badfilter
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248659
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=ichannela.com
+ichannela.com#%#//scriptlet('google-ima3')
+! https://github.com/AdguardTeam/AdguardFilters/issues/248754
+fextralife.com#@#.affiliate:not(body)
+! monetag.com does not store ads or tracking scripts in its own domain
+||monetag.com^$badfilter
+! https://github.com/AdguardTeam/AdguardFilters/issues/247729
+clarksonathletics.com#%#//scriptlet('google-ima3')
+clarksonathletics.com#%#//scriptlet('prevent-element-src-loading', 'script', 'imasdk.googleapis.com/js/sdkloader/ima3.js')
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=clarksonathletics.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/248213
+@@||lenovo.com/*/_cms_lazyload_include_/$xmlhttprequest,jsinject,elemhide,extension
+! https://github.com/AdguardTeam/AdguardFilters/issues/247880
+@@||live.primis.tech/live/liveView.php$domain=apnews.com
+@@||live.primis.tech/live/liveVideo.php$domain=apnews.com
+@@||live.primis.tech/content/omid/static/omid-session-client*.js$domain=apnews.com
+! unbreak videos at zee media group
+zeebiz.com,zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com#%#(()=>{const noop=()=>{},callbacks=[];let player=window.KalturaPlayer||null,ready=false,head=0,flushTimer=null,fallbackTimer=null;const invoke=callback=>{try{callback([]);}catch{}};const flush=()=>{if(ready)return;ready=true;if(flushTimer!==null){clearTimeout(flushTimer);flushTimer=null;}if(fallbackTimer!==null){clearTimeout(fallbackTimer);fallbackTimer=null;}while(head<callbacks.length)invoke(callbacks[head++]);callbacks.length=0;head=0;};const scheduleFlush=()=>{if(ready||flushTimer!==null||callbacks.length===0)return;flushTimer=setTimeout(()=>{flushTimer=null;flush();},150);};const requestBids=(_,callback)=>{if(typeof callback!=="function")return;if(ready){invoke(callback);return;}callbacks.push(callback);if(fallbackTimer===null)fallbackTimer=setTimeout(()=>{fallbackTimer=null;flush();},4000);if(player)scheduleFlush();};try{Object.defineProperty(window,"PWT",{configurable:true,get:()=>({requestBids,generateConfForGPT:noop,addKeyValuePairsToGPTSlots:noop,generateDFPURL:noop}),set:noop});}catch{}try{Object.defineProperty(window,"KalturaPlayer",{configurable:true,get:()=>player,set:value=>{player=value;if(value)scheduleFlush();}});}catch{}})();
+! https://github.com/AdguardTeam/AdguardFilters/issues/247017
+foxsports.com.au#%#//scriptlet('google-ima3')
+!#if (adguard_app_ios || adguard_ext_android_cb)
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=foxsports.com.au
+@@||s0.2mdn.net/instream/video/client.js$domain=foxsports.com.au
+@@||ads.pubmatic.com/AdServer/js/pwt/*/pwt.js$domain=foxsports.com.au
+@@||pubads.g.doubleclick.net/gampad/ads?ad_rule=1&cmsid=*&output=xml_vmap1&sz=640x480&unviewed_position_start=1&description_url=https%3A%2F%2Fwww.foxsports.com.au$domain=imasdk.googleapis.com
+!#endif
+! https://github.com/AdguardTeam/AdguardFilters/issues/245906
+@@||fluid.4strokemedia.com/www/delivery/$domain=3addedminutes.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/246168
+!+ PLATFORM(windows, mac, android, cli)
+@@/hls/*/seg_*.js?token=$xmlhttprequest,domain=vidara.to
+! https://github.com/AdguardTeam/AdguardFilters/issues/245578
+! https://github.com/AdguardTeam/AGLint/issues/260
+! aglint-disable-next-line
+@@://localhost/$elemhide,jsinject,important,app=HDD Regenerator.exe
+! https://github.com/AdguardTeam/AdguardFilters/issues/245198
+!+ PLATFORM(windows, mac, android, cli)
+@@||ebay.*/wcs/pop-report?$jsinject,elemhide,extension
+! https://github.com/AdguardTeam/AdguardFilters/issues/245406
+@@||live.primis.tech/live/liveView.php$domain=glasgowlive.co.uk
+@@||live.primis.tech/live/liveVideo.php$domain=glasgowlive.co.uk
+@@||live.primis.tech/content/omid/static/omid-session-client*.js$domain=glasgowlive.co.uk
+! https://github.com/AdguardTeam/AdguardFilters/issues/244171
+convertcase.net#@#.ads-mobile
+convertcase.net#@#.ads-desktop
+! https://github.com/AdguardTeam/AdguardFilters/issues/243796
+marcusoscarsson.se#@#.ad-loaded
+! https://github.com/AdguardTeam/AdguardFilters/issues/243351
+aryplus.tv#%#//scriptlet('google-ima3')
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=aryplus.tv
+! https://github.com/AdguardTeam/AdguardFilters/issues/242800
+bet365.com.au#@#.rh-ad
+! https://github.com/AdguardTeam/AdguardFilters/issues/241987
+@@||embed.sendtonews.com/player3/$domain=bluebirdbanter.com
+@@||mp.mmvideocdn.com/mini-player/$domain=bluebirdbanter.com
+@@||vms-videos.minutemediaservices.com^$xmlhttprequest,media,domain=bluebirdbanter.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima3,domain=bluebirdbanter.com
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=bluebirdbanter.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/241727
+oregonlive.com#@%#//scriptlet('ubo-aost', 'decodeURI', '/(?=^(?!.*\.js))/')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240988
 @@||assets.connatix.com/Elements/*/jw-player-skin_testing.js$domain=pagesix.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241176
@@ -229,7 +307,7 @@ collider.com#@#.ad-zone-container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/236826
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234817
 ! https://github.com/AdguardTeam/AdguardFilters/issues/235352
-servicenow.com,lichess.org,fluidtopics.com,windguru.cz,nordicsemi.com,learngerman.dw.com,jamf.com#@#div.rendered[id][class*=" "]:not([id*="captcha"]):not(.cell-container)
+ncino.com,servicenow.com,lichess.org,fluidtopics.com,windguru.cz,nordicsemi.com,learngerman.dw.com,jamf.com#@#div.rendered[id][class*=" "]:not([id*="captcha"]):not(.cell-container)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234825
 ! It looks like a website issue. Injecting any stylesheet (even if not via an ad blocker)
 ! containing "[style]" inside ":has()" causes the website to freeze when the copy button is clicked
@@ -417,11 +495,13 @@ amtrak.com#@#.ads-box-border
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,domain=fortune.com
 !+ PLATFORM(ios, ext_android_cb, ext_safari)
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=fortune.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/248939
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218250
-! In EasyList there is rule like "@@||ad.doubleclick.net/ddm/clk/*http$popup" but for some reason it does not fix issue in MV3 extension,
+! In EasyList there is rule like "@@||ad.doubleclick.net/ddm/clk/*http$popup" but for some reason it does not fix issue in the extension,
 ! so as a workaround a rule below is used
-!+ PLATFORM(ext_chromium_mv3)
+!#if (adguard_ext_chromium || adguard_ext_chromium_mv3 || adguard_ext_firefox || adguard_ext_edge || adguard_ext_edge_mv3 || adguard_ext_opera || adguard_ext_opera_mv3)
 @@||ad.doubleclick.net/ddm/clk/*http$~script,~stylesheet,~image,~xmlhttprequest,~subdocument
+!#endif
 ! amazon - "sponsored product hidden for bundled items 'buy this bundled with sponsored item'"
 amazon.*#@#.a-cardui[class*="_new-detail-faceout-box_"]:has(.dynamicSponsoredLabelClass)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218667
@@ -570,10 +650,6 @@ southpark.cc.com#@%#//scriptlet('prevent-element-src-loading', 'script', 'imasdk
 ! https://github.com/AdguardTeam/AdguardFilters/issues/207055
 !+ PLATFORM(ios, ext_safari)
 @@||cdn.tagdeliver.com/cipt/18911.js$domain=thepinknews.com
-! https://github.com/AdguardTeam/AdguardFilters/issues/206661
-@@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=fifetoday.co.uk
-@@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/$domain=fifetoday.co.uk
-@@||c.amazon-adsystem.com/aax2/apstag.js$domain=fifetoday.co.uk
 ! https://github.com/AdguardTeam/AdguardFilters/issues/206470
 britannica.com#%#//scriptlet('googletagservices-gpt')
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb)
@@ -702,7 +778,7 @@ vndb.org#@#img[width="240"][height="400"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/192041
 semprot.com#@#.adUnit
 ! https://github.com/AdguardTeam/AdguardFilters/issues/191324
-$popup,third-party,domain=adblockeronstape.me|adblockeronstreamtape.me|adblockeronstrtape.xyz|adblockplustape.com|adblockplustape.xyz|adblockstreamtape.art|adblockstreamtape.fr|adblockstreamtape.site|adblocktape.online|adblocktape.store|adblocktape.wiki|advertisertape.com|animeworld.biz|antiadtape.com|atrocidades18.net|cloudvideo.tv|d000d.com|databasegdriveplayer.xyz|diampokusy.com|dirproxy.info|dood.la|dood.li|dood.pm|dood.re|dood.sh|dood.so|dood.to|dood.watch|dood.wf|dood.ws|dood.yt|doods.pro|dooood.com|ds2play.com|fembed-hd.com|file-upload.com|filemoon.sx|freeplayervideo.com|geoip.redirect-ads.com|gettapeads.com|haes.tech|hubfiles.ws|katfile.com|kissanime.lol|kokostream.net|livetv498.me|loader.to|luluvdo.com|mixdroop.co|mixdrop.ag|mixdrop.bz|mixdrop.click|mixdrop.club|mixdrop.nu|mixdrop.ps|mixdrop.si|mixdrop.sx|mixdrop.to|mixdrp.co|mixdrp.to|monstream.org|noblocktape.com|okru.link|oneproxy.org|piracyproxy.biz|piraproxy.info|pixroute.com|playtube.ws|pouvideo.cc|projectfreetv2.com|raes.tech|sbplay2.com|sbplay2.xyz|scloud.online|shavetape.cash|ssbstream.net|stapadblockuser.info|stapadblockuser.xyz|stape.fun|stape.me|stapewithadblock.beauty|stapewithadblock.monster|stapewithadblock.xyz|strcloud.in|streamadblocker.cc|streamadblocker.com|streamadblocker.store|streamadblocker.xyz|streamnoads.com|streamta.pe|streamtape.cc|streamtape.com|streamtape.to|streamtape.xyz|streamtapeadblock.art|streamtapeadblockuser.art|streamtapeadblockuser.homes|streamtapeadblockuser.monster|streamtapeadblockuser.xyz|streamz.ws|strtape.cloud|strtapeadblocker.xyz|strtapewithadblock.art|strtapewithadblock.xyz|strtpe.link|supervideo.tv|tapeadsenjoyer.com|tapeadvertisement.com|tapeantiads.com|tapeblocker.com|tapelovesads.org|tapenoads.com|tapewithadblock.com|tapewithadblock.org|theproxy.ws|trafficdepot.xyz|tubeload.co|un-block-voe.net|uploadfiles.pw|uproxy.co|upstream.to|upvid.biz|uqload.com|userload.co|vanfem.com|vgfplay.com|vivo.sx|voe-unblock.com|voe-unblock.net|voe.sx|voeunblock2.com|wootly.ch|y2mate.is|youtubedownloader.sh|ytmp3.cc|ytmp3.sh,badfilter
+$popup,third-party,domain=adblockeronstape.me|adblockeronstreamtape.me|adblockeronstrtape.xyz|adblockplustape.com|adblockplustape.xyz|adblockstreamtape.art|adblockstreamtape.fr|adblockstreamtape.site|adblocktape.online|adblocktape.store|adblocktape.wiki|advertisertape.com|antiadtape.com|atrocidades18.net|cloudvideo.tv|d000d.com|databasegdriveplayer.xyz|diampokusy.com|dirproxy.info|dood.la|dood.li|dood.pm|dood.re|dood.sh|dood.so|dood.to|dood.watch|dood.wf|dood.ws|dood.yt|doods.pro|dooood.com|ds2play.com|fembed-hd.com|file-upload.com|filemoon.sx|freeplayervideo.com|geoip.redirect-ads.com|gettapeads.com|haes.tech|hubfiles.ws|katfile.com|kissanime.lol|kokostream.net|livetv498.me|loader.to|luluvdo.com|mixdroop.co|mixdrop.ag|mixdrop.bz|mixdrop.click|mixdrop.club|mixdrop.nu|mixdrop.ps|mixdrop.si|mixdrop.sx|mixdrop.to|mixdrp.co|mixdrp.to|monstream.org|noblocktape.com|okru.link|oneproxy.org|piracyproxy.biz|piraproxy.info|pixroute.com|playtube.ws|pouvideo.cc|projectfreetv2.com|raes.tech|sbplay2.com|sbplay2.xyz|scloud.online|shavetape.cash|ssbstream.net|stapadblockuser.info|stapadblockuser.xyz|stape.fun|stape.me|stapewithadblock.beauty|stapewithadblock.monster|stapewithadblock.xyz|strcloud.in|streamadblocker.cc|streamadblocker.com|streamadblocker.store|streamadblocker.xyz|streamnoads.com|streamta.pe|streamtape.cc|streamtape.com|streamtape.to|streamtape.xyz|streamtapeadblock.art|streamtapeadblockuser.art|streamtapeadblockuser.homes|streamtapeadblockuser.monster|streamtapeadblockuser.xyz|streamz.ws|strtape.cloud|strtapeadblocker.xyz|strtapewithadblock.art|strtapewithadblock.xyz|strtpe.link|supervideo.tv|tapeadsenjoyer.com|tapeadvertisement.com|tapeantiads.com|tapeblocker.com|tapelovesads.org|tapenoads.com|tapewithadblock.com|tapewithadblock.org|theproxy.ws|trafficdepot.xyz|tubeload.co|un-block-voe.net|uploadfiles.pw|upstream.to|upvid.biz|uqload.com|userload.co|vanfem.com|vivo.sx|voe-unblock.com|voe-unblock.net|voe.sx|voeunblock2.com|wootly.ch|y2mate.is|youtubedownloader.sh|ytmp3.cc|ytmp3.sh,badfilter
 ! https://github.com/AdguardTeam/AdguardFilters/issues/191013
 @@||mygrad.app.io^$extension
 ! https://github.com/AdguardTeam/AdguardFilters/issues/190757
@@ -987,8 +1063,9 @@ kwik.si#@#.adSense
 shareus.io#@#.adunit-container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/170065
 hollywoodreporter.com#@#[id^="jwplayer"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/244736
 ! https://github.com/AdguardTeam/AdguardFilters/issues/169942
-americanhunter.org#@#.video-ad-container
+americanrifleman.org,americanhunter.org#@#.video-ad-container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/169443
 !+ PLATFORM(ios, ext_safari)
 @@||reddit.com/r/*_banner_ads_
@@ -1289,11 +1366,6 @@ pbs.org#@#.banner-ad
 gearspace.com#@#a[onclick]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/147201
 @@||tvid.in/sdk/*.js$domain=em.timesnownews.com
-! https://github.com/AdguardTeam/AdguardFilters/issues/147510
-!+ NOT_PLATFORM(ios, ext_android_cb, ext_safari)
-@@||googletagservices.com/tag/js/gpt.js$domain=scotsman.com,badfilter
-!+ PLATFORM(ios, ext_android_cb, ext_safari)
-@@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/*/pubads_impl.js$domain=scotsman.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/146971
 zol.com.cn#@##search_ad
 ! connect.ubisoft.com - unable to see entered login and not able to link accounts to e. g. Amazon
@@ -1408,8 +1480,6 @@ enate.io#@#iframe[width="100%"][height="90"]
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=prostomob.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/140431
 @@||xweb.instagram.com/ads/preferences/
-! https://github.com/AdguardTeam/AdguardFilters/issues/140588
-/^https?:\/\/[0-9a-z]{8,}\.xyz\/.*/$~media,third-party,domain=sportcast.life,badfilter
 ! https://github.com/AdguardTeam/AdguardFilters/issues/140351
 @@||cdn*.esimg.jp/resize/*/image/nativead/
 ! https://github.com/AdguardTeam/AdguardFilters/issues/140126
@@ -1467,7 +1537,7 @@ primegrid.com#@#img[width="468"][height="60"]
 @@||static.adsafeprotected.com/iasPET*.js$domain=independent.co.uk
 ! Fix issue with video players
 ! In apps $popup modifier sometimes is applied to xmlhttprequest and it causes that video doesn't work
-$popup,third-party,domain=9anime.id|adblockeronstape.me|adblockeronstreamtape.me|adblockeronstrtape.xyz|adblockplustape.com|adblockplustape.xyz|adblockstreamtape.art|adblockstreamtape.fr|adblockstreamtape.site|adblocktape.online|adblocktape.store|adblocktape.wiki|animeworld.biz|atrocidades18.net|bflix.ru|cloudvideo.tv|databasegdriveplayer.xyz|diampokusy.com|dirproxy.info|dood.re|dood.wf|dood.ws|dood.yt|fembed-hd.com|file-upload.com|filemoon.sx|freeplayervideo.com|geoip.redirect-ads.com|haes.tech|hubfiles.ws|katfile.com|kissanime.lol|kokostream.net|livetv498.me|loader.to|mixdrop.bz|mixdrop.click|mixdrop.club|mixdrop.sx|mixdrop.to|mixdrops.xyz|mixdrp.to|monstream.org|myflixer.to|ninjastream.to|oneproxy.org|piracyproxy.biz|piraproxy.info|pixroute.com|playtube.ws|pouvideo.cc|projectfreetv2.com|raes.tech|sbplay2.com|sbplay2.xyz|scloud.online|shavetape.cash|ssbstream.net|stapadblockuser.info|stape.fun|stape.me|stapewithadblock.beauty|stapewithadblock.monster|stapewithadblock.xyz|strcloud.in|streamta.pe|streamtape.com|streamtape.to|streamtapeadblock.art|streamtapeadblockuser.art|streamtapeadblockuser.homes|streamtapeadblockuser.monster|streamtapeadblockuser.xyz|streamz.ws|streamzz.to|strtape.cloud|strtapeadblocker.xyz|strtapewithadblock.art|strtapewithadblock.xyz|strtpe.link|supervideo.tv|theproxy.ws|trafficdepot.xyz|tubeload.co|un-block-voe.net|uploadfiles.pw|uproxy.co|upstream.to|upvid.biz|uqload.com|videovard.to|vivo.sx|voe-unblock.com|voe-unblock.net|voe.sx|voeunblock2.com|wootly.ch|y2mate.is|youtubedownloader.sh|ytmp3.cc,badfilter
+$popup,third-party,domain=9anime.id|adblockeronstape.me|adblockeronstreamtape.me|adblockeronstrtape.xyz|adblockplustape.com|adblockplustape.xyz|adblockstreamtape.art|adblockstreamtape.fr|adblockstreamtape.site|adblocktape.online|adblocktape.store|adblocktape.wiki|atrocidades18.net|bflix.ru|cloudvideo.tv|databasegdriveplayer.xyz|diampokusy.com|dirproxy.info|dood.re|dood.wf|dood.ws|dood.yt|fembed-hd.com|file-upload.com|filemoon.sx|freeplayervideo.com|geoip.redirect-ads.com|haes.tech|hubfiles.ws|katfile.com|kissanime.lol|kokostream.net|livetv498.me|loader.to|mixdrop.bz|mixdrop.click|mixdrop.club|mixdrop.sx|mixdrop.to|mixdrops.xyz|mixdrp.to|monstream.org|myflixer.to|ninjastream.to|oneproxy.org|piracyproxy.biz|piraproxy.info|pixroute.com|playtube.ws|pouvideo.cc|projectfreetv2.com|raes.tech|sbplay2.com|sbplay2.xyz|scloud.online|shavetape.cash|ssbstream.net|stapadblockuser.info|stape.fun|stape.me|stapewithadblock.beauty|stapewithadblock.monster|stapewithadblock.xyz|strcloud.in|streamta.pe|streamtape.com|streamtape.to|streamtapeadblock.art|streamtapeadblockuser.art|streamtapeadblockuser.homes|streamtapeadblockuser.monster|streamtapeadblockuser.xyz|streamz.ws|streamzz.to|strtape.cloud|strtapeadblocker.xyz|strtapewithadblock.art|strtapewithadblock.xyz|strtpe.link|supervideo.tv|theproxy.ws|trafficdepot.xyz|tubeload.co|un-block-voe.net|uploadfiles.pw|upstream.to|upvid.biz|uqload.com|videovard.to|vivo.sx|voe-unblock.com|voe-unblock.net|voe.sx|voeunblock2.com|wootly.ch|y2mate.is|youtubedownloader.sh|ytmp3.cc,badfilter
 ! https://github.com/AdguardTeam/AdguardFilters/issues/136430
 @@||nu.nl^$generichide
 ! https://github.com/AdguardTeam/AdguardFilters/issues/131310
@@ -1540,8 +1610,6 @@ elperiodico.com#@#.adLoaded
 ! https://github.com/AdguardTeam/CoreLibs/issues/1644
 !+ PLATFORM(windows, mac, android, cli)
 @@||sandbox.cryptpad.info^$elemhide,jsinject,content,extension
-! https://github.com/AdguardTeam/AdguardFilters/issues/103244
-@@||securepubads.g.doubleclick.net/gpt/pubads_impl_*.js$domain=thestar.co.uk
 ! adguard-dns.io - fixing domain check in user filter
 @@||api.adguard-dns.io/api/
 ! https://github.com/AdguardTeam/AdguardFilters/issues/95579
@@ -1742,8 +1810,8 @@ pcgamer.com,tomshardware.com#@#.sponsored-article
 ! https://github.com/AdguardTeam/AdguardFilters/issues/174096
 ! https://github.com/AdguardTeam/AdguardFilters/issues/118378
 !#if (adguard_ext_safari || adguard_app_ios)
-/^https?:\/\/.*\.(jpg|jpeg|gif|png|svg|ico|js|txt|css|srt|vtt|webp)/$popup,domain=123-movies.ninja|123movies2022.org|123moviesfree4u.com|123movieshub.tc|123series.ru|2umovies.pro|4anime.gg|4hdmovie.com|4stream.gg|5movies.fm|adblockstrtape.link|animefreak.vip|animekisa.cc|animepahe.com|animesonline.cz|batotoo.com|batotwo.com|bflix.ru|bflix.to|bormanga.online|bunnycdn.ru|clipconverter.cc|cloudvideo.tv|cmovies.vc|dailyuploads.net|databasegdriveplayer.co|divicast.com|dood.la|dood.pm|dood.sh|dood.so|dood.to|dood.video|dood.watch|dood.ws|dood.yt|doodcdn.com|dopebox.to|dramacool.pk|eplayvid.com|eplayvid.net|extreme-down.plus|files.im|filmestorrents.net|filmyzilla.beauty|filmyzilla.directory|flixhq.ru|fmovies.app|fmovies.ps|fplayer.info|gayforfans.com|gdtot.nl|go-stream.site|gogoanimes.to|gomovies.pics|gospeljingle.com|hds-streaming-hd.com|hexupload.net|hindilinks4u.cam|hindilinks4u.nl|housecardsummerbutton.com|hurawatch.at|hurawatch.it|jujutsukaisen-manga.online|kaiju-no8.com|kaisen-jujutsu.com|kimetsuscans.online|kimoitv.com|kiss-anime.org|kissanime2.org|leveling-solo.org|lookmoviess.com|magusbridemanga.com|manhuascan.com|manhuascan.me|mixdrop.sx|mkvcage.site|mkvhub.tech|mlbstream.me|mlsbd.shop|movierulz.cam|movies2watch.ru|movies2watch.tv|moviesrulz.net|moviesverse.mobi|mp4upload.com|myflixer.it|myflixer.pw|myflixer.ru|myflixer.today|myflixertv.to|nbastream.nu|nflstream.io|ngomik.net|nkiri.com|nswgame.com|olympicstreams.me|paidnaija.com|playemulator.online|primewire.today|prmovies.bz|prmovies.org|putlocker.digital|putlockers.fm|racaty.io|record-ragnarok.com|sflix.to|shadowrangers.live|skidrow-games.com|skidrowcodex.net|sockshare.ac|solarmovies.movie|speedvideo.net|sportsbay.watch|steampiay.cc|stemplay.cc|streamsb.net|streamta.pe|streamtape.cc|streamtape.com|streamtape.net|streamz.ws|strikeout.cc|strikeout.nu|strtape.cloud|strtape.site|strtape.tech|strtapeadblock.me|strtpe.link|tapecontent.net|telerium.net|turkish123.com|un-block-voe.net|upbam.org|upornia.*|uprot.net|upstream.to|upvid.co|vidbam.org|vidsrc.me|vipbox.lc|vipleague.im|vipleague.st|vipleague.tv|viprow.me|viprow.nu|vipstand.se|voe-unblock.com|voe.sx|voeunbl0ck.com|voeunblk.com|vumoo.to|vumoo.vip|watchseries.ninja|watchseriess.net|watchseriesstream.com|wawacity.work|xmovies8.fun|xn--tream2watch-i9d.com|yesmovies.id|yesmovies.mn|ymovies.to|yomovies.cam|yomovies.pl|yomovies.pm|youflix.site|youtube4kdownloader.com|yseries.tv|ytanime.tv|yts-subs.com|yts.movie,badfilter
-$popup,third-party,domain=adblockeronstape.me|adblockeronstreamtape.me|adblockeronstrtape.xyz|adblockplustape.com|adblockplustape.xyz|adblockstreamtape.art|adblockstreamtape.fr|adblockstreamtape.site|adblocktape.online|adblocktape.store|adblocktape.wiki|animeworld.biz|antiadtape.com|atrocidades18.net|bflix.ru|cloudvideo.tv|databasegdriveplayer.xyz|diampokusy.com|dirproxy.info|dood.la|dood.pm|dood.re|dood.sh|dood.so|dood.to|dood.watch|dood.wf|dood.ws|dood.yt|doods.pro|dooood.com|ds2play.com|fembed-hd.com|file-upload.com|filemoon.sx|freeplayervideo.com|geoip.redirect-ads.com|haes.tech|hubfiles.ws|katfile.com|kissanime.lol|kokostream.net|livetv498.me|loader.to|luluvdo.com|mixdroop.co|mixdrop.bz|mixdrop.click|mixdrop.club|mixdrop.sx|mixdrop.to|mixdrops.xyz|mixdrp.co|mixdrp.to|monstream.org|noblocktape.com|okru.link|oneproxy.org|piracyproxy.biz|piraproxy.info|pixroute.com|playtube.ws|pouvideo.cc|projectfreetv2.com|raes.tech|sbplay2.com|sbplay2.xyz|scloud.online|shavetape.cash|ssbstream.net|stapadblockuser.info|stapadblockuser.xyz|stape.fun|stape.me|stapewithadblock.beauty|stapewithadblock.monster|stapewithadblock.xyz|strcloud.in|streamadblocker.com|streamadblocker.store|streamadblocker.xyz|streamnoads.com|streamta.pe|streamtape.com|streamtape.to|streamtape.xyz|streamtapeadblock.art|streamtapeadblockuser.art|streamtapeadblockuser.homes|streamtapeadblockuser.monster|streamtapeadblockuser.xyz|streamz.ws|strtape.cloud|strtapeadblocker.xyz|strtapewithadblock.art|strtapewithadblock.xyz|strtpe.link|supervideo.tv|tapeantiads.com|tapeblocker.com|tapenoads.com|tapewithadblock.com|tapewithadblock.org|theproxy.ws|trafficdepot.xyz|tubeload.co|un-block-voe.net|uploadfiles.pw|uproxy.co|upstream.to|upvid.biz|uqload.com|vgfplay.com|videovard.to|vivo.sx|voe-unblock.com|voe-unblock.net|voe.sx|voeunblock2.com|wootly.ch|y2mate.is|youtubedownloader.sh|ytmp3.cc|ytmp3.sh,badfilter
+/^https?:\/\/.*\.(jpg|jpeg|gif|png|svg|ico|js|txt|css|srt|vtt|webp)/$popup,domain=123-movies.ninja|123movies2022.org|123moviesfree4u.com|123movieshub.tc|123series.ru|2umovies.pro|4anime.gg|4hdmovie.com|4stream.gg|5movies.fm|adblockstrtape.link|animefreak.vip|animekisa.cc|animepahe.com|animesonline.cz|batotoo.com|batotwo.com|bflix.ru|bflix.to|bormanga.online|bunnycdn.ru|clipconverter.cc|cloudvideo.tv|cmovies.vc|dailyuploads.net|databasegdriveplayer.co|divicast.com|dood.la|dood.pm|dood.sh|dood.so|dood.to|dood.video|dood.watch|dood.ws|dood.yt|doodcdn.com|dopebox.to|dramacool.pk|eplayvid.com|eplayvid.net|extreme-down.plus|files.im|filmestorrents.net|filmyzilla.beauty|filmyzilla.directory|flixhq.ru|fmovies.ps|fplayer.info|gayforfans.com|gdtot.nl|go-stream.site|gogoanimes.to|gospeljingle.com|hds-streaming-hd.com|hexupload.net|hindilinks4u.cam|hindilinks4u.nl|housecardsummerbutton.com|hurawatch.at|hurawatch.it|jujutsukaisen-manga.online|kaiju-no8.com|kaisen-jujutsu.com|kimetsuscans.online|kimoitv.com|kiss-anime.org|kissanime2.org|leveling-solo.org|lookmoviess.com|magusbridemanga.com|manhuascan.com|manhuascan.me|mixdrop.sx|mkvcage.site|mkvhub.tech|mlbstream.me|mlsbd.shop|movies2watch.ru|movies2watch.tv|moviesrulz.net|moviesverse.mobi|mp4upload.com|myflixer.it|myflixer.pw|myflixer.ru|myflixer.today|myflixertv.to|nbastream.nu|nflstream.io|ngomik.net|nkiri.com|nswgame.com|olympicstreams.me|paidnaija.com|playemulator.online|primewire.today|prmovies.bz|prmovies.org|putlocker.digital|putlockers.fm|racaty.io|record-ragnarok.com|sflix.to|shadowrangers.live|skidrow-games.com|skidrowcodex.net|sockshare.ac|solarmovies.movie|speedvideo.net|sportsbay.watch|steampiay.cc|stemplay.cc|streamsb.net|streamta.pe|streamtape.cc|streamtape.com|streamtape.net|streamz.ws|strikeout.cc|strikeout.nu|strtape.cloud|strtape.site|strtape.tech|strtapeadblock.me|strtpe.link|tapecontent.net|telerium.net|turkish123.com|un-block-voe.net|upbam.org|upornia.*|uprot.net|upstream.to|upvid.co|vidbam.org|vidsrc.me|vipbox.ga|vipleague.im|vipleague.st|vipleague.tv|viprow.me|viprow.nu|vipstand.se|voe-unblock.com|voe.sx|voeunbl0ck.com|voeunblk.com|vumoo.to|vumoo.vip|watchseries.ninja|watchseriess.net|watchseriesstream.com|wawacity.work|xmovies8.fun|xn--tream2watch-i9d.com|yesmovies.id|yesmovies.mn|ymovies.to|yomovies.cam|yomovies.pl|yomovies.pm|youflix.site|youtube4kdownloader.com|yseries.tv|ytanime.tv|yts-subs.com|yts.movie,badfilter
+$popup,third-party,domain=adblockeronstape.me|adblockeronstreamtape.me|adblockeronstrtape.xyz|adblockplustape.com|adblockplustape.xyz|adblockstreamtape.art|adblockstreamtape.fr|adblockstreamtape.site|adblocktape.online|adblocktape.store|adblocktape.wiki|antiadtape.com|atrocidades18.net|bflix.ru|cloudvideo.tv|databasegdriveplayer.xyz|diampokusy.com|dirproxy.info|dood.la|dood.pm|dood.re|dood.sh|dood.so|dood.to|dood.watch|dood.wf|dood.ws|dood.yt|doods.pro|dooood.com|ds2play.com|fembed-hd.com|file-upload.com|filemoon.sx|freeplayervideo.com|geoip.redirect-ads.com|haes.tech|hubfiles.ws|katfile.com|kissanime.lol|kokostream.net|livetv498.me|loader.to|luluvdo.com|mixdroop.co|mixdrop.bz|mixdrop.click|mixdrop.club|mixdrop.sx|mixdrop.to|mixdrops.xyz|mixdrp.co|mixdrp.to|monstream.org|noblocktape.com|okru.link|oneproxy.org|piracyproxy.biz|piraproxy.info|pixroute.com|playtube.ws|pouvideo.cc|projectfreetv2.com|raes.tech|sbplay2.com|sbplay2.xyz|scloud.online|shavetape.cash|ssbstream.net|stapadblockuser.info|stapadblockuser.xyz|stape.fun|stape.me|stapewithadblock.beauty|stapewithadblock.monster|stapewithadblock.xyz|strcloud.in|streamadblocker.com|streamadblocker.store|streamadblocker.xyz|streamnoads.com|streamta.pe|streamtape.com|streamtape.to|streamtape.xyz|streamtapeadblock.art|streamtapeadblockuser.art|streamtapeadblockuser.homes|streamtapeadblockuser.monster|streamtapeadblockuser.xyz|streamz.ws|strtape.cloud|strtapeadblocker.xyz|strtapewithadblock.art|strtapewithadblock.xyz|strtpe.link|supervideo.tv|tapeantiads.com|tapeblocker.com|tapenoads.com|tapewithadblock.com|tapewithadblock.org|theproxy.ws|trafficdepot.xyz|tubeload.co|un-block-voe.net|uploadfiles.pw|upstream.to|upvid.biz|uqload.com|videovard.to|vivo.sx|voe-unblock.com|voe-unblock.net|voe.sx|voeunblock2.com|wootly.ch|y2mate.is|youtubedownloader.sh|ytmp3.cc|ytmp3.sh,badfilter
 !#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/118188
 !+ NOT_PLATFORM(windows, mac, android, cli, ext_chromium)
@@ -1981,10 +2049,6 @@ safeframe.googlesyndication.com##.left-container
 @@||orion-http.gw.postman.co/v*/request$jsinject,elemhide,extension
 ! https://github.com/AdguardTeam/AdguardFilters/issues/93490
 @@||arstechnica.com^$generichide,badfilter
-! https://github.com/AdguardTeam/AdguardFilters/issues/93650
-@@||googletagservices.com/tag/js/gpt.js$domain=falkirkherald.co.uk
-@@||securepubads.g.doubleclick.net/gpt/pubads_impl_*.js$domain=falkirkherald.co.uk
-@@||googletagmanager.com/gtm.js$domain=falkirkherald.co.uk
 ! https://github.com/AdguardTeam/AdguardFilters/issues/94090
 !+ PLATFORM(ios, ext_android_cb, ext_safari)
 @@||c.amazon-adsystem.com/aax2/apstag.js$domain=wsj.com|edition.cnn.com
@@ -2579,16 +2643,13 @@ nonfungerbils.com#@#iframe[width="600"][height="90"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/57791
 ! https://github.com/AdguardTeam/AdguardFilters/issues/57787
 ! https://github.com/AdguardTeam/AdguardFilters/issues/60011
-@@||api.adinplay.com/libs/aiptag/*/tag.min.js$domain=v6p9d9t4.ssl.hwcdn.net|golfroyale.io|zoneroyale.com|creatur.io|wormate.io|octagor.com|lordz2.io|brutalmania.io|findcat.io|evowars.io|shellshock.io|dinoman.io|bombhopper.io|clashblade.com|littlebigsnake.com|evoworld.io
+@@||api.adinplay.com/libs/aiptag/*/tag.min.js$domain=v6p9d9t4.ssl.hwcdn.net|golfroyale.io|creatur.io|wormate.io|octagor.com|lordz2.io|brutalmania.io|findcat.io|evowars.io|shellshock.io|dinoman.io|bombhopper.io|clashblade.com|littlebigsnake.com|evoworld.io
 ! https://github.com/AdguardTeam/AdguardFilters/issues/57036
 @@||vidoza.net/embed-*.html$subdocument
 ! https://github.com/AdguardTeam/AdguardFilters/issues/56205
 @@||redactor.creatium.io^$document
 ! https://github.com/AdguardTeam/AdguardFilters/issues/56922
 @@||short.croclix.me/*js/viewad.js
-! https://github.com/AdguardTeam/AdguardFilters/issues/56921
-@@||short.goldenfaucet.io/*js/viewad.js
-@@||short.goldenfaucet.io/*templates/css/viewad.css
 ! https://github.com/AdguardTeam/AdguardFilters/issues/56916
 @@||short.cliquebook.net/*js/viewad.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/56884
@@ -2905,8 +2966,6 @@ bing.com#@#.b_adBottom
 @@||odc.officeapps.live.com/odc/$elemhide,jsinject,extension
 ! https://github.com/AdguardTeam/AdguardFilters/issues/45129
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=gousfbulls.com
-! https://github.com/AdguardTeam/AdguardFilters/issues/45230
-idilyazar.com#@#.ads_wrapper
 ! https://forum.adguard.com/index.php?threads/.36087/
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=agario-play.com
 @@||securepubads.g.doubleclick.net/gpt/pubads_impl_*.js$domain=agario-play.com
@@ -3993,8 +4052,6 @@ godlikeproductions.com#@#img[width="468"][height="60"]
 crunchbase.com#@##mobile-ad
 ! Yandex Metrika - some icons are blocked
 @@||yastatic.net/metrika/*/bower_components/$domain=metrika.yandex.ru|metrika.yandex.by|metrika.yandex.kz|metrika.yandex.com.tr
-! https://github.com/AdguardTeam/AdguardFilters/issues/6900
-@@||downloads.freevintageposters.com/advertising-posters.jpg
 ! https://github.com/AdguardTeam/AdguardFilters/issues/6770
 @@||moat.com/creatives/advertiser/$domain=moat.com
 @@||moat.com/api/entity_report/advertiser/$domain=moat.com
@@ -4218,8 +4275,6 @@ domodedovo.ru#@##adLink1
 @@||themes.googleusercontent.com/static/fonts/$domain=tweaktown.com
 ! https://forum.adguard.com/index.php?threads/16226/
 @@_468x60_$domain=top100arena.com
-! https://github.com/AdguardTeam/AdguardFilters/issues/3460
-@@||motherless.com/favorites/
 ! https://github.com/AdguardTeam/AdguardForWindows/issues/1292
 @@||192.168.$~third-party
 ! https://forum.adguard.com/index.php?threads/15980/
